@@ -633,7 +633,7 @@ para("**Reproducibility.** The whole pipeline—data checks, preprocessing, spli
      f"`{MAN['data_fingerprint'][:12]}`) and the split file (`{MAN['split_hash']}`) were hashed, and every saved model checkpoint "
      "carries these hashes so that results from a different protocol, data version or split cannot be mixed. cuDNN autotuning was "
      "enabled for speed, so repeated runs on other hardware can differ slightly at the numerical level. All patient-level and "
-     "recording-level test predictions were saved. Code: [[repository URL to be completed]]; data: JNU-CTG public release "
+     "recording-level test predictions were saved. Code: https://github.com/atillamrcmk/jnu_ctg_working; data: JNU-CTG public release "
      "[[DOI to be completed]].")
 seeds = pd.DataFrame([
     ["Outer fold assignment", "StratifiedKFold, random_state = 42"],
