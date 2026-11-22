@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+~$*
+
+# veri seti ve büyük ara dosyalar (JNU-CTG ayrıca indirilir)
+metadata.csv
+JNU_CTG_Tez/cache/
+JNU_CTG_Tez/_local_work/
+JNU_CTG_Tez/inventory/
+JNU_CTG_Tez/runs/smoke_*/
+
+# model checkpoint'leri ve yarım kalmış yazımlar
+*.pt
+*.tmp
+*.tmp[0-9]

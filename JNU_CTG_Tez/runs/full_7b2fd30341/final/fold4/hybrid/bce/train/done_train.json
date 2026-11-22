@@ -1,0 +1,25 @@
+{
+ "sig": "cbd1e8891d1f7cc3",
+ "run_key": "final/fold4/hybrid/bce/train",
+ "arch": "hybrid",
+ "arm": "bce",
+ "hp": {
+  "lr": 0.0003468005780333433,
+  "batch_size": 64,
+  "dropout": 0.2675736881261489,
+  "filters": 32,
+  "kernel": 7,
+  "hidden": 32,
+  "layers": 2,
+  "d_model": 64,
+  "heads": 4
+ },
+ "arm_params": {},
+ "seed": 4819,
+ "best_val_ap": 0.01565111190421724,
+ "best_epoch": 0,
+ "epochs_run": 6,
+ "early_stopped": true,
+ "total_sec": 48.1,
+ "peak_gpu_mem_mb": 583.3
+}

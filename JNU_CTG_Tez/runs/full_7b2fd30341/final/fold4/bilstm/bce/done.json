@@ -1,0 +1,26 @@
+{
+ "protocol_hash": "7b2fd30341",
+ "split_hash": "72197ea719ab",
+ "fold": 4,
+ "arch": "bilstm",
+ "arm": "bce",
+ "hp": {
+  "lr": 0.0008916105049384704,
+  "batch_size": 128,
+  "dropout": 0.3762064597818279,
+  "hidden": 32,
+  "layers": 2
+ },
+ "arm_params": {},
+ "seed": 4819,
+ "threshold": 0.012479699216783047,
+ "threshold_rule": "max_F1_iç_doğrulama (F1=0.0541)",
+ "inner_val_ap": 0.008409984478229684,
+ "train_patient_prevalence": 0.007334659341722727,
+ "best_epoch": 12,
+ "epochs_run": 18,
+ "train_minutes": 0.69,
+ "peak_gpu_mem_mb": 1026.0,
+ "n_test_patients": 2513,
+ "n_test_pos": 18
+}

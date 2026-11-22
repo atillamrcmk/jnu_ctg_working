@@ -1,0 +1,14 @@
+{
+ "protocol_hash": "7b2fd30341",
+ "data_fingerprint": "e063c9074c8d4aa95cd27ca030addc89c2e3cb5b",
+ "split_hash": "72197ea719ab",
+ "n_records": 20709,
+ "n_patients": 12568,
+ "n_pos_patients": 91,
+ "clin_cols": [
+  "maternal_age",
+  "gravidity",
+  "parity",
+  "bmi"
+ ]
+}

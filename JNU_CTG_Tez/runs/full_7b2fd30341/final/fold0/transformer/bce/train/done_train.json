@@ -1,0 +1,21 @@
+{
+ "sig": "97e93555c2d90d02",
+ "run_key": "final/fold0/transformer/bce/train",
+ "arch": "transformer",
+ "arm": "bce",
+ "hp": {
+  "lr": 0.002623093087485119,
+  "batch_size": 32,
+  "dropout": 0.18715954773860966,
+  "d_model": 64,
+  "heads": 2
+ },
+ "arm_params": {},
+ "seed": 819,
+ "best_val_ap": 0.01257587611896581,
+ "best_epoch": 6,
+ "epochs_run": 12,
+ "early_stopped": true,
+ "total_sec": 71.20000000000002,
+ "peak_gpu_mem_mb": 1207.4
+}

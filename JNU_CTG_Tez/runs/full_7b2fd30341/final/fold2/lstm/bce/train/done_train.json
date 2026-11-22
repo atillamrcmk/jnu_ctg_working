@@ -1,0 +1,21 @@
+{
+ "sig": "f8e3f231d8454147",
+ "run_key": "final/fold2/lstm/bce/train",
+ "arch": "lstm",
+ "arm": "bce",
+ "hp": {
+  "lr": 0.0016028368681355737,
+  "batch_size": 32,
+  "dropout": 0.2834849244065308,
+  "hidden": 64,
+  "layers": 2
+ },
+ "arm_params": {},
+ "seed": 2819,
+ "best_val_ap": 0.011814712936845405,
+ "best_epoch": 4,
+ "epochs_run": 10,
+ "early_stopped": true,
+ "total_sec": 50.4,
+ "peak_gpu_mem_mb": 1325.7
+}

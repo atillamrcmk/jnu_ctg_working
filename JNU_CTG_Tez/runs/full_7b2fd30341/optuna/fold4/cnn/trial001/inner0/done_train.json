@@ -1,0 +1,21 @@
+{
+ "sig": "d3d261dd1dcb8382",
+ "run_key": "optuna/fold4/cnn/trial001/inner0",
+ "arch": "cnn",
+ "arm": "bce",
+ "hp": {
+  "lr": 0.0015718741468131975,
+  "batch_size": 64,
+  "dropout": 0.3301075667563672,
+  "filters": 32,
+  "kernel": 3
+ },
+ "arm_params": {},
+ "seed": 4043,
+ "best_val_ap": 0.014280326623401559,
+ "best_epoch": 6,
+ "epochs_run": 12,
+ "early_stopped": true,
+ "total_sec": 36.9,
+ "peak_gpu_mem_mb": 2402.4
+}

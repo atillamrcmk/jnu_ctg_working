@@ -1,0 +1,24 @@
+{
+ "sig": "1ca36c2119f8676a",
+ "run_key": "final/fold3/cnn/focal/train",
+ "arch": "cnn",
+ "arm": "focal",
+ "hp": {
+  "lr": 0.00033929949553298356,
+  "batch_size": 64,
+  "dropout": 0.10674266400361049,
+  "filters": 64,
+  "kernel": 3
+ },
+ "arm_params": {
+  "gamma": 2.0,
+  "alpha": null
+ },
+ "seed": 3819,
+ "best_val_ap": 0.01386781758348821,
+ "best_epoch": 0,
+ "epochs_run": 6,
+ "early_stopped": true,
+ "total_sec": 19.0,
+ "peak_gpu_mem_mb": 1088.0
+}

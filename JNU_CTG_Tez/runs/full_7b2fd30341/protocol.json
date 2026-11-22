@@ -1,0 +1,144 @@
+{
+ "protocol": {
+  "protocol_version": "1.0",
+  "seed": 42,
+  "target": "neonatal_asphyxia",
+  "fs_hz": 4,
+  "n_samples": 7200,
+  "channels": [
+   "FHR",
+   "UC"
+  ],
+  "fhr_missing_rule": "FHR==0 -> eksik; tüm boşluklar doğrusal interpolasyon (kenarlar en yakın geçerli değer); interpolasyon öncesi eksik maskesi ayrı kanal olarak saklanır (öneri)",
+  "uc_zero_is_missing": false,
+  "exclude_fully_missing_fhr": true,
+  "max_fhr_missing_frac": null,
+  "use_mask_channel": true,
+  "clinical_features": [
+   "maternal_age",
+   "gravidity",
+   "parity",
+   "bmi"
+  ],
+  "include_gestational_age": false,
+  "clinical_missing_indicators": true,
+  "clinical_clip_percentiles": [
+   0.5,
+   99.5
+  ],
+  "n_outer": 5,
+  "inner_scheme": "stratified_patient_holdout",
+  "inner_val_frac": 0.2,
+  "n_inner": 1,
+  "archs": [
+   "cnn",
+   "lstm",
+   "transformer",
+   "bilstm",
+   "hybrid"
+  ],
+  "arms": [
+   "bce",
+   "wbce",
+   "focal",
+   "balanced"
+  ],
+  "hybrid_clinical_ablation": true,
+  "ablation_arms": [
+   "bce"
+  ],
+  "cnn_blocks": 4,
+  "cnn_pool": 4,
+  "rnn_pool": 8,
+  "transformer_patch": 16,
+  "transformer_layers": 2,
+  "transformer_ff_mult": 2,
+  "hybrid_cnn_blocks": 2,
+  "hybrid_clin_hidden": 32,
+  "fusion_hidden": 64,
+  "n_trials": 5,
+  "tpe_startup": 3,
+  "search_space": {
+   "lr": [
+    0.0001,
+    0.003,
+    "log"
+   ],
+   "batch_size": [
+    32,
+    64,
+    128
+   ],
+   "dropout": [
+    0.1,
+    0.5
+   ],
+   "filters": [
+    32,
+    64,
+    128
+   ],
+   "kernel": [
+    3,
+    5,
+    7
+   ],
+   "hidden": [
+    32,
+    64,
+    128
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "d_model": [
+    64,
+    128
+   ],
+   "heads": [
+    2,
+    4,
+    8
+   ]
+  },
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "grad_clip": 1.0,
+  "amp": true,
+  "max_epochs": 30,
+  "patience": 5,
+  "min_epochs": 3,
+  "eval_batch_size": 512,
+  "wbce_pos_weight": "n_neg_records / n_pos_records (iç eğitim, kayıt birimi)",
+  "focal_gamma_grid": [
+   2.0
+  ],
+  "focal_alpha": null,
+  "balanced_rule": "WeightedRandomSampler: her sınıf toplam 0,5 olasılık; sınıf içinde her hasta eşit (kayıt ağırlığı 1/n_kayıt)",
+  "patient_agg": "mean",
+  "threshold_rule": "iç doğrulama hasta olasılıklarında F1'i maksimize eden eşik; eşitlikte en yüksek eşik; iç doğrulamada pozitif yoksa geri dönüş: eğitim prevalansı kantili",
+  "calibration": null,
+  "n_boot": 2000,
+  "n_perm": 2000,
+  "alpha": 0.05,
+  "ig_arch": "hybrid",
+  "ig_arm": "bce",
+  "ig_steps": 64,
+  "ig_window_sec": 60
+ },
+ "mode": "full",
+ "smoke": {
+  "folds": [
+   0
+  ],
+  "neg_patients_per_role": 150,
+  "n_trials": 1,
+  "max_epochs": 1,
+  "patience": 1,
+  "min_epochs": 1,
+  "n_boot": 50,
+  "n_perm": 50
+ },
+ "hash": "7b2fd30341"
+}

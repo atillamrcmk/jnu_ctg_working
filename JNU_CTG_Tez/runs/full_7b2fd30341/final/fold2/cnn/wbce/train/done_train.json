@@ -1,0 +1,26 @@
+{
+ "sig": "37bb2fe5f5704c95",
+ "run_key": "final/fold2/cnn/wbce/train",
+ "arch": "cnn",
+ "arm": "wbce",
+ "hp": {
+  "lr": 0.001026514087122894,
+  "batch_size": 64,
+  "dropout": 0.23472302951619356,
+  "filters": 128,
+  "kernel": 3
+ },
+ "arm_params": {
+  "pos_weight": 141.7741935483871,
+  "n_pos_records": 93,
+  "n_neg_records": 13185,
+  "unit": "kayıt (iç eğitim)"
+ },
+ "seed": 2819,
+ "best_val_ap": 0.01511958679069323,
+ "best_epoch": 3,
+ "epochs_run": 9,
+ "early_stopped": true,
+ "total_sec": 62.9,
+ "peak_gpu_mem_mb": 2103.8
+}

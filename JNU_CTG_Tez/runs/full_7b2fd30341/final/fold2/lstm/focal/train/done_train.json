@@ -1,0 +1,24 @@
+{
+ "sig": "8066833d767950e5",
+ "run_key": "final/fold2/lstm/focal/train",
+ "arch": "lstm",
+ "arm": "focal",
+ "hp": {
+  "lr": 0.0016028368681355737,
+  "batch_size": 32,
+  "dropout": 0.2834849244065308,
+  "hidden": 64,
+  "layers": 2
+ },
+ "arm_params": {
+  "gamma": 2.0,
+  "alpha": null
+ },
+ "seed": 2819,
+ "best_val_ap": 0.01239891696484009,
+ "best_epoch": 3,
+ "epochs_run": 9,
+ "early_stopped": true,
+ "total_sec": 47.400000000000006,
+ "peak_gpu_mem_mb": 1325.6
+}

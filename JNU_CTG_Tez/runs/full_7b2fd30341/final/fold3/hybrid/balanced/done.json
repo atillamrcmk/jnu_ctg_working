@@ -1,0 +1,32 @@
+{
+ "protocol_hash": "7b2fd30341",
+ "split_hash": "72197ea719ab",
+ "fold": 3,
+ "arch": "hybrid",
+ "arm": "balanced",
+ "hp": {
+  "lr": 0.0007530919844615304,
+  "batch_size": 128,
+  "dropout": 0.480281559082145,
+  "filters": 32,
+  "kernel": 5,
+  "hidden": 32,
+  "layers": 2,
+  "d_model": 128,
+  "heads": 2
+ },
+ "arm_params": {
+  "rule": "WeightedRandomSampler: her sınıf toplam 0,5 olasılık; sınıf içinde her hasta eşit (kayıt ağırlığı 1/n_kayıt)"
+ },
+ "seed": 3819,
+ "threshold": 0.9996140599250793,
+ "threshold_rule": "max_F1_iç_doğrulama (F1=0.1333)",
+ "inner_val_ap": 0.08054674287768633,
+ "train_patient_prevalence": 0.007334659341722727,
+ "best_epoch": 14,
+ "epochs_run": 20,
+ "train_minutes": 2.48,
+ "peak_gpu_mem_mb": 884.4,
+ "n_test_patients": 2513,
+ "n_test_pos": 18
+}

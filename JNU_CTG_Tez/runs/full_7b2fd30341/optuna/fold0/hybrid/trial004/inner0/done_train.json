@@ -1,0 +1,25 @@
+{
+ "sig": "c68dbe2e5e5f4a5e",
+ "run_key": "optuna/fold0/hybrid/trial004/inner0",
+ "arch": "hybrid",
+ "arm": "bce",
+ "hp": {
+  "lr": 0.000544080752574205,
+  "batch_size": 64,
+  "dropout": 0.453440697284931,
+  "filters": 32,
+  "kernel": 3,
+  "hidden": 32,
+  "layers": 1,
+  "d_model": 64,
+  "heads": 2
+ },
+ "arm_params": {},
+ "seed": 46,
+ "best_val_ap": 0.022261253372198187,
+ "best_epoch": 0,
+ "epochs_run": 6,
+ "early_stopped": true,
+ "total_sec": 35.9,
+ "peak_gpu_mem_mb": 1437.4
+}

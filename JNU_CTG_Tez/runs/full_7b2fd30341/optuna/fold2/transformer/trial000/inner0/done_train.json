@@ -1,0 +1,21 @@
+{
+ "sig": "7ce1f2c1f708def5",
+ "run_key": "optuna/fold2/transformer/trial000/inner0",
+ "arch": "transformer",
+ "arm": "bce",
+ "hp": {
+  "lr": 0.00026876094273103136,
+  "batch_size": 128,
+  "dropout": 0.1289575000638677,
+  "d_model": 128,
+  "heads": 4
+ },
+ "arm_params": {},
+ "seed": 2042,
+ "best_val_ap": 0.016074946064173836,
+ "best_epoch": 4,
+ "epochs_run": 10,
+ "early_stopped": true,
+ "total_sec": 68.1,
+ "peak_gpu_mem_mb": 646.8
+}

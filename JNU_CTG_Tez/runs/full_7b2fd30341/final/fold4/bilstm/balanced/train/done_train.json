@@ -1,0 +1,23 @@
+{
+ "sig": "b78b8ae808286d46",
+ "run_key": "final/fold4/bilstm/balanced/train",
+ "arch": "bilstm",
+ "arm": "balanced",
+ "hp": {
+  "lr": 0.0008916105049384704,
+  "batch_size": 128,
+  "dropout": 0.3762064597818279,
+  "hidden": 32,
+  "layers": 2
+ },
+ "arm_params": {
+  "rule": "WeightedRandomSampler: her sınıf toplam 0,5 olasılık; sınıf içinde her hasta eşit (kayıt ağırlığı 1/n_kayıt)"
+ },
+ "seed": 4819,
+ "best_val_ap": 0.0530636817706526,
+ "best_epoch": 5,
+ "epochs_run": 11,
+ "early_stopped": true,
+ "total_sec": 25.3,
+ "peak_gpu_mem_mb": 1026.6
+}

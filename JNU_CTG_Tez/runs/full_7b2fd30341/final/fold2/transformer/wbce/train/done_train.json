@@ -1,0 +1,26 @@
+{
+ "sig": "2973242b17991766",
+ "run_key": "final/fold2/transformer/wbce/train",
+ "arch": "transformer",
+ "arm": "wbce",
+ "hp": {
+  "lr": 0.00044650469670961445,
+  "batch_size": 32,
+  "dropout": 0.39502964103804544,
+  "d_model": 128,
+  "heads": 2
+ },
+ "arm_params": {
+  "pos_weight": 141.7741935483871,
+  "n_pos_records": 93,
+  "n_neg_records": 13185,
+  "unit": "kayıt (iç eğitim)"
+ },
+ "seed": 2819,
+ "best_val_ap": 0.015649492123893154,
+ "best_epoch": 6,
+ "epochs_run": 12,
+ "early_stopped": true,
+ "total_sec": 100.80000000000001,
+ "peak_gpu_mem_mb": 641.7
+}

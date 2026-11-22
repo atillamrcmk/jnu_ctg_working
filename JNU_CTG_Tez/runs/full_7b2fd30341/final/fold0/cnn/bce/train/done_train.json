@@ -1,0 +1,21 @@
+{
+ "sig": "cbe0ad988392c14d",
+ "run_key": "final/fold0/cnn/bce/train",
+ "arch": "cnn",
+ "arm": "bce",
+ "hp": {
+  "lr": 0.0003574712922600243,
+  "batch_size": 32,
+  "dropout": 0.1624074561769746,
+  "filters": 128,
+  "kernel": 5
+ },
+ "arm_params": {},
+ "seed": 819,
+ "best_val_ap": 0.012763989222557705,
+ "best_epoch": 4,
+ "epochs_run": 10,
+ "early_stopped": true,
+ "total_sec": 75.6,
+ "peak_gpu_mem_mb": 2956.9
+}

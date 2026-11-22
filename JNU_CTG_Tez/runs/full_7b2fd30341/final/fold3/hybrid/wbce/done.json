@@ -1,0 +1,35 @@
+{
+ "protocol_hash": "7b2fd30341",
+ "split_hash": "72197ea719ab",
+ "fold": 3,
+ "arch": "hybrid",
+ "arm": "wbce",
+ "hp": {
+  "lr": 0.0007530919844615304,
+  "batch_size": 128,
+  "dropout": 0.480281559082145,
+  "filters": 32,
+  "kernel": 5,
+  "hidden": 32,
+  "layers": 2,
+  "d_model": 128,
+  "heads": 2
+ },
+ "arm_params": {
+  "pos_weight": 133.32323232323233,
+  "n_pos_records": 99,
+  "n_neg_records": 13199,
+  "unit": "kayıt (iç eğitim)"
+ },
+ "seed": 3819,
+ "threshold": 0.1517806202173233,
+ "threshold_rule": "max_F1_iç_doğrulama (F1=0.0800)",
+ "inner_val_ap": 0.016989797805378626,
+ "train_patient_prevalence": 0.007334659341722727,
+ "best_epoch": 1,
+ "epochs_run": 7,
+ "train_minutes": 0.75,
+ "peak_gpu_mem_mb": 884.4,
+ "n_test_patients": 2513,
+ "n_test_pos": 18
+}

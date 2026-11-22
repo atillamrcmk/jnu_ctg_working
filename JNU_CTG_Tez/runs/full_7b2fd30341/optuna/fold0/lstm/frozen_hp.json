@@ -1,0 +1,16 @@
+{
+ "hp": {
+  "lr": 0.0007257305414014822,
+  "batch_size": 128,
+  "dropout": 0.38029346324227803,
+  "hidden": 32,
+  "layers": 2
+ },
+ "trial": 3,
+ "inner_val_ap": 0.04515099983424811,
+ "fold": 0,
+ "arch": "lstm",
+ "n_complete": 5,
+ "n_failed": 0,
+ "frozen_at": "2026-11-22T00:23:04"
+}

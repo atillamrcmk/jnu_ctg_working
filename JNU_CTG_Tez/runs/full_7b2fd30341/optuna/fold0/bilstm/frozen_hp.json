@@ -1,0 +1,16 @@
+{
+ "hp": {
+  "lr": 0.00044742221054912224,
+  "batch_size": 64,
+  "dropout": 0.19078191573691436,
+  "hidden": 32,
+  "layers": 2
+ },
+ "trial": 2,
+ "inner_val_ap": 0.017663260502978284,
+ "fold": 0,
+ "arch": "bilstm",
+ "n_complete": 5,
+ "n_failed": 0,
+ "frozen_at": "2026-11-22T00:33:52"
+}

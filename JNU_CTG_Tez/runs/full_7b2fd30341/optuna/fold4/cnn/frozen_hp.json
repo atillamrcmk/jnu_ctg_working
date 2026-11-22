@@ -1,0 +1,16 @@
+{
+ "hp": {
+  "lr": 0.0015718741468131975,
+  "batch_size": 64,
+  "dropout": 0.3301075667563672,
+  "filters": 32,
+  "kernel": 3
+ },
+ "trial": 1,
+ "inner_val_ap": 0.014280326623401559,
+ "fold": 4,
+ "arch": "cnn",
+ "n_complete": 5,
+ "n_failed": 0,
+ "frozen_at": "2026-11-22T04:14:56"
+}

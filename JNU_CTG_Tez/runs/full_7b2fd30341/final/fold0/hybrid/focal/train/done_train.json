@@ -1,0 +1,28 @@
+{
+ "sig": "d03ef20d64cb4056",
+ "run_key": "final/fold0/hybrid/focal/train",
+ "arch": "hybrid",
+ "arm": "focal",
+ "hp": {
+  "lr": 0.000544080752574205,
+  "batch_size": 64,
+  "dropout": 0.453440697284931,
+  "filters": 32,
+  "kernel": 3,
+  "hidden": 32,
+  "layers": 1,
+  "d_model": 64,
+  "heads": 2
+ },
+ "arm_params": {
+  "gamma": 2.0,
+  "alpha": null
+ },
+ "seed": 819,
+ "best_val_ap": 0.01272102508390527,
+ "best_epoch": 1,
+ "epochs_run": 7,
+ "early_stopped": true,
+ "total_sec": 42.400000000000006,
+ "peak_gpu_mem_mb": 1437.4
+}

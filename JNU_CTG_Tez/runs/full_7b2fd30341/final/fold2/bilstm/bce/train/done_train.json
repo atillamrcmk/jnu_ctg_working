@@ -1,0 +1,21 @@
+{
+ "sig": "39c6f6c451db4b98",
+ "run_key": "final/fold2/bilstm/bce/train",
+ "arch": "bilstm",
+ "arm": "bce",
+ "hp": {
+  "lr": 0.0001147744636302043,
+  "batch_size": 32,
+  "dropout": 0.4983508992876978,
+  "hidden": 64,
+  "layers": 2
+ },
+ "arm_params": {},
+ "seed": 2819,
+ "best_val_ap": 0.01453691484068536,
+ "best_epoch": 29,
+ "epochs_run": 30,
+ "early_stopped": false,
+ "total_sec": 257.5,
+ "peak_gpu_mem_mb": 1924.0
+}

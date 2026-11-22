@@ -1,0 +1,21 @@
+{
+ "sig": "b9de5b36c6f1c3e0",
+ "run_key": "optuna/fold1/bilstm/trial004/inner0",
+ "arch": "bilstm",
+ "arm": "bce",
+ "hp": {
+  "lr": 0.00011457807396504616,
+  "batch_size": 128,
+  "dropout": 0.24514611190523644,
+  "hidden": 32,
+  "layers": 2
+ },
+ "arm_params": {},
+ "seed": 1046,
+ "best_val_ap": 0.01436390683396676,
+ "best_epoch": 4,
+ "epochs_run": 10,
+ "early_stopped": true,
+ "total_sec": 1740.7,
+ "peak_gpu_mem_mb": 1874.0
+}

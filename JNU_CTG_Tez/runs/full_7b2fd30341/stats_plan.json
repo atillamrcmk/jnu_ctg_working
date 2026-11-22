@@ -1,0 +1,200 @@
+{
+ "primary": [
+  {
+   "arch": "cnn",
+   "arm": "wbce",
+   "ref": "bce",
+   "metric": "AP"
+  },
+  {
+   "arch": "cnn",
+   "arm": "focal",
+   "ref": "bce",
+   "metric": "AP"
+  },
+  {
+   "arch": "cnn",
+   "arm": "balanced",
+   "ref": "bce",
+   "metric": "AP"
+  },
+  {
+   "arch": "lstm",
+   "arm": "wbce",
+   "ref": "bce",
+   "metric": "AP"
+  },
+  {
+   "arch": "lstm",
+   "arm": "focal",
+   "ref": "bce",
+   "metric": "AP"
+  },
+  {
+   "arch": "lstm",
+   "arm": "balanced",
+   "ref": "bce",
+   "metric": "AP"
+  },
+  {
+   "arch": "transformer",
+   "arm": "wbce",
+   "ref": "bce",
+   "metric": "AP"
+  },
+  {
+   "arch": "transformer",
+   "arm": "focal",
+   "ref": "bce",
+   "metric": "AP"
+  },
+  {
+   "arch": "transformer",
+   "arm": "balanced",
+   "ref": "bce",
+   "metric": "AP"
+  },
+  {
+   "arch": "bilstm",
+   "arm": "wbce",
+   "ref": "bce",
+   "metric": "AP"
+  },
+  {
+   "arch": "bilstm",
+   "arm": "focal",
+   "ref": "bce",
+   "metric": "AP"
+  },
+  {
+   "arch": "bilstm",
+   "arm": "balanced",
+   "ref": "bce",
+   "metric": "AP"
+  },
+  {
+   "arch": "hybrid",
+   "arm": "wbce",
+   "ref": "bce",
+   "metric": "AP"
+  },
+  {
+   "arch": "hybrid",
+   "arm": "focal",
+   "ref": "bce",
+   "metric": "AP"
+  },
+  {
+   "arch": "hybrid",
+   "arm": "balanced",
+   "ref": "bce",
+   "metric": "AP"
+  }
+ ],
+ "secondary_ci_only": [
+  {
+   "arch": "cnn",
+   "arm": "wbce",
+   "ref": "bce",
+   "metric": "FA_per_1000_neg"
+  },
+  {
+   "arch": "cnn",
+   "arm": "focal",
+   "ref": "bce",
+   "metric": "FA_per_1000_neg"
+  },
+  {
+   "arch": "cnn",
+   "arm": "balanced",
+   "ref": "bce",
+   "metric": "FA_per_1000_neg"
+  },
+  {
+   "arch": "lstm",
+   "arm": "wbce",
+   "ref": "bce",
+   "metric": "FA_per_1000_neg"
+  },
+  {
+   "arch": "lstm",
+   "arm": "focal",
+   "ref": "bce",
+   "metric": "FA_per_1000_neg"
+  },
+  {
+   "arch": "lstm",
+   "arm": "balanced",
+   "ref": "bce",
+   "metric": "FA_per_1000_neg"
+  },
+  {
+   "arch": "transformer",
+   "arm": "wbce",
+   "ref": "bce",
+   "metric": "FA_per_1000_neg"
+  },
+  {
+   "arch": "transformer",
+   "arm": "focal",
+   "ref": "bce",
+   "metric": "FA_per_1000_neg"
+  },
+  {
+   "arch": "transformer",
+   "arm": "balanced",
+   "ref": "bce",
+   "metric": "FA_per_1000_neg"
+  },
+  {
+   "arch": "bilstm",
+   "arm": "wbce",
+   "ref": "bce",
+   "metric": "FA_per_1000_neg"
+  },
+  {
+   "arch": "bilstm",
+   "arm": "focal",
+   "ref": "bce",
+   "metric": "FA_per_1000_neg"
+  },
+  {
+   "arch": "bilstm",
+   "arm": "balanced",
+   "ref": "bce",
+   "metric": "FA_per_1000_neg"
+  },
+  {
+   "arch": "hybrid",
+   "arm": "wbce",
+   "ref": "bce",
+   "metric": "FA_per_1000_neg"
+  },
+  {
+   "arch": "hybrid",
+   "arm": "focal",
+   "ref": "bce",
+   "metric": "FA_per_1000_neg"
+  },
+  {
+   "arch": "hybrid",
+   "arm": "balanced",
+   "ref": "bce",
+   "metric": "FA_per_1000_neg"
+  }
+ ],
+ "clinical_ablation": [
+  {
+   "arch": "hybrid",
+   "arm": "bce",
+   "ref_arch": "hybrid_noclin",
+   "metric": "AP"
+  }
+ ],
+ "n_boot": 2000,
+ "n_perm": 2000,
+ "alpha": 0.05,
+ "correction": "Holm (birincil aile)",
+ "bootstrap": "eşli, dış kat × sınıf katmanlı",
+ "permutation": "eşli skor değişimi, kat içi yüzdelik sıra ölçeği"
+}

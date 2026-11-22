@@ -1,0 +1,6 @@
+değişken,anlam,tahmin anında bilinebilirlik,modelde,eksik_kayit,eksik_%
+maternal_age,Anne yaşı (yıl),Kayıt anında bilinir,True,1,0.0
+gravidity,Gebelik sayısı (record_id ile tutarlılık yukarıda kontrol edildi),Kayıt anında bilinir,True,7,0.03
+parity,Doğum sayısı,Kayıt anında bilinir; mevcut doğumu içerip içermediği aşağıda veriyle kontrol edilir,True,10,0.05
+bmi,Vücut kitle indeksi; ölçüm zamanı veri tanımında belirtilmemiş,"Belirsiz — öneri olarak dahil, sınırlılık olarak raporlanır",True,3700,17.87
+gestational_age,"README: doğumdaki gebelik haftası (kohort ort. 39,22 hf); kayıtlar doğumdan 1–2 hf önce",Kayıt anında bilinmez -> varsayılan olarak dışlandı,False,26,0.13

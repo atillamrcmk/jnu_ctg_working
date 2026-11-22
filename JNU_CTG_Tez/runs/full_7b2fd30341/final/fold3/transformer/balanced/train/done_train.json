@@ -1,0 +1,23 @@
+{
+ "sig": "c170e4c092c64dc0",
+ "run_key": "final/fold3/transformer/balanced/train",
+ "arch": "transformer",
+ "arm": "balanced",
+ "hp": {
+  "lr": 0.0010764039450990577,
+  "batch_size": 128,
+  "dropout": 0.4671140795983425,
+  "d_model": 128,
+  "heads": 2
+ },
+ "arm_params": {
+  "rule": "WeightedRandomSampler: her sınıf toplam 0,5 olasılık; sınıf içinde her hasta eşit (kayıt ağırlığı 1/n_kayıt)"
+ },
+ "seed": 3819,
+ "best_val_ap": 0.016436574769735115,
+ "best_epoch": 7,
+ "epochs_run": 13,
+ "early_stopped": true,
+ "total_sec": 67.30000000000001,
+ "peak_gpu_mem_mb": 649.2
+}

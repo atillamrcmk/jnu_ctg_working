@@ -1,0 +1,5 @@
+adim,kayit,hasta,pozitif_kayit,pozitif_hasta,kontrol_noktası
+1. Tüm metadata,20769,12606,154,91,beklenen 20769 kayıt / 12606 hasta / 154 poz. kayıt / 91 poz. hasta
+2. Geçerli dalga biçimi dosyası ile eşleşen,20769,12606,154,91,
+3. Hedefi eksik olmayan,20711,12568,154,91,
+4. FHR tamamen eksik olmayan,20709,12568,154,91,

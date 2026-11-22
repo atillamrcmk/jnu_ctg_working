@@ -1,0 +1,30 @@
+{
+ "sig": "3b8bcee14f3b145f",
+ "run_key": "final/fold1/hybrid/wbce/train",
+ "arch": "hybrid",
+ "arm": "wbce",
+ "hp": {
+  "lr": 0.0009429485194832576,
+  "batch_size": 64,
+  "dropout": 0.39572421818302095,
+  "filters": 64,
+  "kernel": 5,
+  "hidden": 64,
+  "layers": 1,
+  "d_model": 64,
+  "heads": 4
+ },
+ "arm_params": {
+  "pos_weight": 131.09,
+  "n_pos_records": 100,
+  "n_neg_records": 13109,
+  "unit": "kayıt (iç eğitim)"
+ },
+ "seed": 1819,
+ "best_val_ap": 0.009136951396329543,
+ "best_epoch": 0,
+ "epochs_run": 6,
+ "early_stopped": true,
+ "total_sec": 51.0,
+ "peak_gpu_mem_mb": 1087.8
+}

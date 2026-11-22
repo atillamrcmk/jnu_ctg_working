@@ -1,0 +1,16 @@
+{
+ "python": "3.11.9",
+ "torch": "2.11.0+cu128",
+ "cuda": "12.8",
+ "cudnn": 91900,
+ "optuna": "5.1.0",
+ "sklearn": "1.9.1",
+ "numpy": "2.4.6",
+ "pandas": "3.1.1",
+ "matplotlib": "3.11.2",
+ "device": "cuda",
+ "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+ "gpu_mem_gb": 6.4,
+ "platform": "Windows-10-10.0.26300-SP0",
+ "colab": false
+}

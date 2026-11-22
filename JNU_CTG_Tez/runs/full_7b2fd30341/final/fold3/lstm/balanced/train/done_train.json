@@ -1,0 +1,23 @@
+{
+ "sig": "853ab1f947f60957",
+ "run_key": "final/fold3/lstm/balanced/train",
+ "arch": "lstm",
+ "arm": "balanced",
+ "hp": {
+  "lr": 0.0001816305542809618,
+  "batch_size": 32,
+  "dropout": 0.3742568646946448,
+  "hidden": 64,
+  "layers": 2
+ },
+ "arm_params": {
+  "rule": "WeightedRandomSampler: her sınıf toplam 0,5 olasılık; sınıf içinde her hasta eşit (kayıt ağırlığı 1/n_kayıt)"
+ },
+ "seed": 3819,
+ "best_val_ap": 0.010131923633010112,
+ "best_epoch": 12,
+ "epochs_run": 18,
+ "early_stopped": true,
+ "total_sec": 76.99999999999999,
+ "peak_gpu_mem_mb": 1325.3
+}

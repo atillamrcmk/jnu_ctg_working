@@ -1,0 +1,15 @@
+,,asfiksi=0,asfiksi=1
+maternal_age,mean,29.55,29.2
+maternal_age,std,4.28,3.78
+gravidity,mean,1.9,1.78
+gravidity,std,1.22,0.95
+parity,mean,0.45,0.27
+parity,std,0.59,0.52
+bmi,mean,29.28,26.25
+bmi,std,68.54,3.43
+gestational_age_w,mean,39.95,39.52
+gestational_age_w,std,66.58,2.1
+fhr_missing_frac,mean,0.06,0.05
+fhr_missing_frac,std,0.12,0.1
+uc_zero_frac,mean,0.01,0.01
+uc_zero_frac,std,0.06,0.03

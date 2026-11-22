@@ -1,0 +1,763 @@
+{"time": "2026-11-22T00:07:51", "kind": "session_start", "run_root": "C:\\Users\\ATILLAMERCIMEK\\Desktop\\bengu_tez\\JNU_CTG_Tez\\runs\\full_7b2fd30341", "device": "NVIDIA GeForce RTX 3060 Laptop GPU"}
+{"time": "2026-11-22T00:07:51", "kind": "legacy_inventory", "n_files": 0}
+{"time": "2026-11-22T00:07:59", "kind": "splits_ready", "split_hash": "72197ea719ab", "n_patients": 12568, "n_pos_patients": 91}
+{"time": "2026-11-22T00:08:06", "kind": "sanity_ok", "n": 24}
+{"time": "2026-11-22T00:08:09", "kind": "run_start", "run_key": "optuna/fold0/cnn/trial000/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:09:49", "kind": "session_start", "run_root": "C:\\Users\\ATILLAMERCIMEK\\Desktop\\bengu_tez\\JNU_CTG_Tez\\runs\\full_7b2fd30341", "device": "NVIDIA GeForce RTX 3060 Laptop GPU"}
+{"time": "2026-11-22T00:09:49", "kind": "legacy_inventory", "n_files": 0}
+{"time": "2026-11-22T00:09:58", "kind": "splits_ready", "split_hash": "72197ea719ab", "n_patients": 12568, "n_pos_patients": 91}
+{"time": "2026-11-22T00:10:02", "kind": "sanity_ok", "n": 24}
+{"time": "2026-11-22T00:10:02", "kind": "optuna_resume_trial", "fold": 0, "arch": "cnn", "trial": 0}
+{"time": "2026-11-22T00:10:05", "kind": "resume", "run_key": "optuna/fold0/cnn/trial000/inner0", "from_epoch": 10, "best_ap": 0.0124}
+{"time": "2026-11-22T00:11:00", "kind": "run_done", "run_key": "optuna/fold0/cnn/trial000/inner0", "best_val_ap": 0.0159, "best_epoch": 10, "minutes": 2.3}
+{"time": "2026-11-22T00:11:00", "kind": "optuna_trial", "fold": 0, "arch": "cnn", "trial": 0, "value": 0.0159, "hp": {"lr": 0.0003574712922600243, "batch_size": 32, "dropout": 0.1624074561769746, "filters": 128, "kernel": 5}}
+{"time": "2026-11-22T00:11:01", "kind": "run_start", "run_key": "optuna/fold0/cnn/trial001/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:12:38", "kind": "run_done", "run_key": "optuna/fold0/cnn/trial001/inner0", "best_val_ap": 0.0145, "best_epoch": 7, "minutes": 1.6}
+{"time": "2026-11-22T00:12:38", "kind": "optuna_trial", "fold": 0, "arch": "cnn", "trial": 1, "value": 0.0145, "hp": {"lr": 0.0003574712922600243, "batch_size": 32, "dropout": 0.1624074561769746, "filters": 128, "kernel": 5}}
+{"time": "2026-11-22T00:12:38", "kind": "run_start", "run_key": "optuna/fold0/cnn/trial002/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:13:18", "kind": "run_done", "run_key": "optuna/fold0/cnn/trial002/inner0", "best_val_ap": 0.0105, "best_epoch": 1, "minutes": 0.7}
+{"time": "2026-11-22T00:13:18", "kind": "optuna_trial", "fold": 0, "arch": "cnn", "trial": 2, "value": 0.0105, "hp": {"lr": 0.002708160864249967, "batch_size": 32, "dropout": 0.17336180394137352, "filters": 64, "kernel": 5}}
+{"time": "2026-11-22T00:13:18", "kind": "run_start", "run_key": "optuna/fold0/cnn/trial003/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:14:39", "kind": "run_done", "run_key": "optuna/fold0/cnn/trial003/inner0", "best_val_ap": 0.0118, "best_epoch": 5, "minutes": 1.3}
+{"time": "2026-11-22T00:14:39", "kind": "optuna_trial", "fold": 0, "arch": "cnn", "trial": 3, "value": 0.0118, "hp": {"lr": 0.00048347652789508175, "batch_size": 32, "dropout": 0.4426821123267842, "filters": 128, "kernel": 5}}
+{"time": "2026-11-22T00:14:39", "kind": "run_start", "run_key": "optuna/fold0/cnn/trial004/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:15:31", "kind": "run_done", "run_key": "optuna/fold0/cnn/trial004/inner0", "best_val_ap": 0.0105, "best_epoch": 1, "minutes": 0.9}
+{"time": "2026-11-22T00:15:31", "kind": "optuna_trial", "fold": 0, "arch": "cnn", "trial": 4, "value": 0.0105, "hp": {"lr": 0.0015269690595842804, "batch_size": 64, "dropout": 0.2724051365673562, "filters": 128, "kernel": 3}}
+{"time": "2026-11-22T00:15:31", "kind": "hp_frozen", "fold": 0, "arch": "cnn", "trial": 0, "inner_val_ap": 0.0159}
+{"time": "2026-11-22T00:15:31", "kind": "run_start", "run_key": "final/fold0/cnn/bce/train", "arch": "cnn", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:16:46", "kind": "run_done", "run_key": "final/fold0/cnn/bce/train", "best_val_ap": 0.0128, "best_epoch": 4, "minutes": 1.3}
+{"time": "2026-11-22T00:16:49", "kind": "final_done", "fold": 0, "arch": "cnn", "arm": "bce", "inner_val_ap": 0.0128, "threshold": 0.01488}
+{"time": "2026-11-22T00:16:49", "kind": "run_start", "run_key": "final/fold0/cnn/wbce/train", "arch": "cnn", "arm": "wbce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:18:11", "kind": "run_done", "run_key": "final/fold0/cnn/wbce/train", "best_val_ap": 0.0188, "best_epoch": 5, "minutes": 1.4}
+{"time": "2026-11-22T00:18:12", "kind": "final_done", "fold": 0, "arch": "cnn", "arm": "wbce", "inner_val_ap": 0.0188, "threshold": 0.02822}
+{"time": "2026-11-22T00:18:12", "kind": "run_start", "run_key": "final/fold0/cnn/focal/train", "arch": "cnn", "arm": "focal", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:19:37", "kind": "run_done", "run_key": "final/fold0/cnn/focal/train", "best_val_ap": 0.0121, "best_epoch": 5, "minutes": 1.4}
+{"time": "2026-11-22T00:19:38", "kind": "final_done", "fold": 0, "arch": "cnn", "arm": "focal", "inner_val_ap": 0.0121, "threshold": 0.18374}
+{"time": "2026-11-22T00:19:38", "kind": "run_start", "run_key": "final/fold0/cnn/balanced/train", "arch": "cnn", "arm": "balanced", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:20:59", "kind": "run_done", "run_key": "final/fold0/cnn/balanced/train", "best_val_ap": 0.0153, "best_epoch": 5, "minutes": 1.4}
+{"time": "2026-11-22T00:21:01", "kind": "final_done", "fold": 0, "arch": "cnn", "arm": "balanced", "inner_val_ap": 0.0153, "threshold": 0.00143}
+{"time": "2026-11-22T00:21:01", "kind": "run_start", "run_key": "optuna/fold0/lstm/trial000/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:21:18", "kind": "run_done", "run_key": "optuna/fold0/lstm/trial000/inner0", "best_val_ap": 0.0091, "best_epoch": 0, "minutes": 0.3}
+{"time": "2026-11-22T00:21:18", "kind": "optuna_trial", "fold": 0, "arch": "lstm", "trial": 0, "value": 0.0091, "hp": {"lr": 0.00014789365614666463, "batch_size": 32, "dropout": 0.23085562232445592, "hidden": 32, "layers": 1}}
+{"time": "2026-11-22T00:21:18", "kind": "run_start", "run_key": "optuna/fold0/lstm/trial001/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:21:27", "kind": "run_done", "run_key": "optuna/fold0/lstm/trial001/inner0", "best_val_ap": 0.0152, "best_epoch": 0, "minutes": 0.1}
+{"time": "2026-11-22T00:21:27", "kind": "optuna_trial", "fold": 0, "arch": "lstm", "trial": 1, "value": 0.0152, "hp": {"lr": 0.00121292850928371, "batch_size": 64, "dropout": 0.12275397466046073, "hidden": 32, "layers": 1}}
+{"time": "2026-11-22T00:21:27", "kind": "run_start", "run_key": "optuna/fold0/lstm/trial002/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:21:33", "kind": "run_done", "run_key": "optuna/fold0/lstm/trial002/inner0", "best_val_ap": 0.0242, "best_epoch": 2, "minutes": 0.1}
+{"time": "2026-11-22T00:21:33", "kind": "optuna_trial", "fold": 0, "arch": "lstm", "trial": 2, "value": 0.0242, "hp": {"lr": 0.00012978966264864697, "batch_size": 128, "dropout": 0.2541507657580553, "hidden": 32, "layers": 1}}
+{"time": "2026-11-22T00:21:33", "kind": "run_start", "run_key": "optuna/fold0/lstm/trial003/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:21:51", "kind": "run_done", "run_key": "optuna/fold0/lstm/trial003/inner0", "best_val_ap": 0.0452, "best_epoch": 7, "minutes": 0.3}
+{"time": "2026-11-22T00:21:51", "kind": "optuna_trial", "fold": 0, "arch": "lstm", "trial": 3, "value": 0.0452, "hp": {"lr": 0.0007257305414014822, "batch_size": 128, "dropout": 0.38029346324227803, "hidden": 32, "layers": 2}}
+{"time": "2026-11-22T00:21:51", "kind": "run_start", "run_key": "optuna/fold0/lstm/trial004/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:22:47", "kind": "session_start", "run_root": "C:\\Users\\ATILLAMERCIMEK\\Desktop\\bengu_tez\\JNU_CTG_Tez\\runs\\full_7b2fd30341", "device": "NVIDIA GeForce RTX 3060 Laptop GPU"}
+{"time": "2026-11-22T00:22:47", "kind": "legacy_inventory", "n_files": 0}
+{"time": "2026-11-22T00:22:54", "kind": "splits_ready", "split_hash": "72197ea719ab", "n_patients": 12568, "n_pos_patients": 91}
+{"time": "2026-11-22T00:22:57", "kind": "sanity_ok", "n": 24}
+{"time": "2026-11-22T00:22:58", "kind": "optuna_resume_trial", "fold": 0, "arch": "lstm", "trial": 4}
+{"time": "2026-11-22T00:23:00", "kind": "resume", "run_key": "optuna/fold0/lstm/trial004/inner0", "from_epoch": 3, "best_ap": 0.0115}
+{"time": "2026-11-22T00:23:04", "kind": "run_done", "run_key": "optuna/fold0/lstm/trial004/inner0", "best_val_ap": 0.0115, "best_epoch": 1, "minutes": 0.1}
+{"time": "2026-11-22T00:23:04", "kind": "optuna_trial", "fold": 0, "arch": "lstm", "trial": 4, "value": 0.0115, "hp": {"lr": 0.0015416257843178498, "batch_size": 128, "dropout": 0.4371160794529133, "hidden": 32, "layers": 1}}
+{"time": "2026-11-22T00:23:04", "kind": "hp_frozen", "fold": 0, "arch": "lstm", "trial": 3, "inner_val_ap": 0.0452}
+{"time": "2026-11-22T00:23:04", "kind": "run_start", "run_key": "final/fold0/lstm/bce/train", "arch": "lstm", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:23:12", "kind": "run_done", "run_key": "final/fold0/lstm/bce/train", "best_val_ap": 0.0261, "best_epoch": 0, "minutes": 0.1}
+{"time": "2026-11-22T00:23:12", "kind": "final_done", "fold": 0, "arch": "lstm", "arm": "bce", "inner_val_ap": 0.0261, "threshold": 0.01187}
+{"time": "2026-11-22T00:23:12", "kind": "run_start", "run_key": "final/fold0/lstm/wbce/train", "arch": "lstm", "arm": "wbce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:23:27", "kind": "run_done", "run_key": "final/fold0/lstm/wbce/train", "best_val_ap": 0.0176, "best_epoch": 5, "minutes": 0.2}
+{"time": "2026-11-22T00:23:27", "kind": "final_done", "fold": 0, "arch": "lstm", "arm": "wbce", "inner_val_ap": 0.0176, "threshold": 0.50486}
+{"time": "2026-11-22T00:23:27", "kind": "run_start", "run_key": "final/fold0/lstm/focal/train", "arch": "lstm", "arm": "focal", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:23:35", "kind": "run_done", "run_key": "final/fold0/lstm/focal/train", "best_val_ap": 0.0062, "best_epoch": 0, "minutes": 0.1}
+{"time": "2026-11-22T00:23:36", "kind": "final_done", "fold": 0, "arch": "lstm", "arm": "focal", "inner_val_ap": 0.0062, "threshold": 0.14248}
+{"time": "2026-11-22T00:23:36", "kind": "run_start", "run_key": "final/fold0/lstm/balanced/train", "arch": "lstm", "arm": "balanced", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:23:52", "kind": "run_done", "run_key": "final/fold0/lstm/balanced/train", "best_val_ap": 0.0322, "best_epoch": 6, "minutes": 0.3}
+{"time": "2026-11-22T00:23:52", "kind": "final_done", "fold": 0, "arch": "lstm", "arm": "balanced", "inner_val_ap": 0.0322, "threshold": 0.81888}
+{"time": "2026-11-22T00:23:52", "kind": "run_start", "run_key": "optuna/fold0/transformer/trial000/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:24:55", "kind": "run_done", "run_key": "optuna/fold0/transformer/trial000/inner0", "best_val_ap": 0.0099, "best_epoch": 2, "minutes": 1.0}
+{"time": "2026-11-22T00:24:55", "kind": "optuna_trial", "fold": 0, "arch": "transformer", "trial": 0, "value": 0.0099, "hp": {"lr": 0.0017106575643421574, "batch_size": 64, "dropout": 0.24372433512322877, "d_model": 64, "heads": 8}}
+{"time": "2026-11-22T00:24:55", "kind": "run_start", "run_key": "optuna/fold0/transformer/trial001/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:25:31", "kind": "run_done", "run_key": "optuna/fold0/transformer/trial001/inner0", "best_val_ap": 0.0144, "best_epoch": 0, "minutes": 0.6}
+{"time": "2026-11-22T00:25:31", "kind": "optuna_trial", "fold": 0, "arch": "transformer", "trial": 1, "value": 0.0144, "hp": {"lr": 0.002623093087485119, "batch_size": 32, "dropout": 0.18715954773860966, "d_model": 64, "heads": 2}}
+{"time": "2026-11-22T00:25:31", "kind": "run_start", "run_key": "optuna/fold0/transformer/trial002/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:26:10", "kind": "run_done", "run_key": "optuna/fold0/transformer/trial002/inner0", "best_val_ap": 0.011, "best_epoch": 0, "minutes": 0.7}
+{"time": "2026-11-22T00:26:10", "kind": "optuna_trial", "fold": 0, "arch": "transformer", "trial": 2, "value": 0.011, "hp": {"lr": 0.0008723245664662182, "batch_size": 128, "dropout": 0.20338012234682945, "d_model": 128, "heads": 4}}
+{"time": "2026-11-22T00:26:10", "kind": "run_start", "run_key": "optuna/fold0/transformer/trial003/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:26:58", "kind": "run_done", "run_key": "optuna/fold0/transformer/trial003/inner0", "best_val_ap": 0.0128, "best_epoch": 2, "minutes": 0.8}
+{"time": "2026-11-22T00:26:58", "kind": "optuna_trial", "fold": 0, "arch": "transformer", "trial": 3, "value": 0.0128, "hp": {"lr": 0.0003035339251440189, "batch_size": 32, "dropout": 0.2118631589146357, "d_model": 64, "heads": 2}}
+{"time": "2026-11-22T00:26:58", "kind": "run_start", "run_key": "optuna/fold0/transformer/trial004/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:27:28", "kind": "run_done", "run_key": "optuna/fold0/transformer/trial004/inner0", "best_val_ap": 0.0136, "best_epoch": 2, "minutes": 0.5}
+{"time": "2026-11-22T00:27:28", "kind": "optuna_trial", "fold": 0, "arch": "transformer", "trial": 4, "value": 0.0136, "hp": {"lr": 0.000251709001610244, "batch_size": 128, "dropout": 0.4835763868978747, "d_model": 64, "heads": 2}}
+{"time": "2026-11-22T00:27:28", "kind": "hp_frozen", "fold": 0, "arch": "transformer", "trial": 1, "inner_val_ap": 0.0144}
+{"time": "2026-11-22T00:27:28", "kind": "run_start", "run_key": "final/fold0/transformer/bce/train", "arch": "transformer", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:28:40", "kind": "run_done", "run_key": "final/fold0/transformer/bce/train", "best_val_ap": 0.0126, "best_epoch": 6, "minutes": 1.2}
+{"time": "2026-11-22T00:28:40", "kind": "final_done", "fold": 0, "arch": "transformer", "arm": "bce", "inner_val_ap": 0.0126, "threshold": 0.01338}
+{"time": "2026-11-22T00:28:40", "kind": "run_start", "run_key": "final/fold0/transformer/wbce/train", "arch": "transformer", "arm": "wbce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:29:45", "kind": "run_done", "run_key": "final/fold0/transformer/wbce/train", "best_val_ap": 0.0158, "best_epoch": 5, "minutes": 1.1}
+{"time": "2026-11-22T00:29:46", "kind": "final_done", "fold": 0, "arch": "transformer", "arm": "wbce", "inner_val_ap": 0.0158, "threshold": 0.02926}
+{"time": "2026-11-22T00:29:46", "kind": "run_start", "run_key": "final/fold0/transformer/focal/train", "arch": "transformer", "arm": "focal", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:30:22", "kind": "run_done", "run_key": "final/fold0/transformer/focal/train", "best_val_ap": 0.009, "best_epoch": 0, "minutes": 0.6}
+{"time": "2026-11-22T00:30:23", "kind": "final_done", "fold": 0, "arch": "transformer", "arm": "focal", "inner_val_ap": 0.009, "threshold": 0.11687}
+{"time": "2026-11-22T00:30:23", "kind": "run_start", "run_key": "final/fold0/transformer/balanced/train", "arch": "transformer", "arm": "balanced", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:30:58", "kind": "run_done", "run_key": "final/fold0/transformer/balanced/train", "best_val_ap": 0.0104, "best_epoch": 0, "minutes": 0.6}
+{"time": "2026-11-22T00:30:58", "kind": "final_done", "fold": 0, "arch": "transformer", "arm": "balanced", "inner_val_ap": 0.0104, "threshold": 0.53704}
+{"time": "2026-11-22T00:30:59", "kind": "run_start", "run_key": "optuna/fold0/bilstm/trial000/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:31:42", "kind": "run_done", "run_key": "optuna/fold0/bilstm/trial000/inner0", "best_val_ap": 0.0144, "best_epoch": 5, "minutes": 0.7}
+{"time": "2026-11-22T00:31:42", "kind": "optuna_trial", "fold": 0, "arch": "bilstm", "trial": 0, "value": 0.0144, "hp": {"lr": 0.002889947330081266, "batch_size": 32, "dropout": 0.27778779838872125, "hidden": 32, "layers": 1}}
+{"time": "2026-11-22T00:31:42", "kind": "run_start", "run_key": "optuna/fold0/bilstm/trial001/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:32:44", "kind": "run_done", "run_key": "optuna/fold0/bilstm/trial001/inner0", "best_val_ap": 0.015, "best_epoch": 5, "minutes": 1.0}
+{"time": "2026-11-22T00:32:44", "kind": "optuna_trial", "fold": 0, "arch": "bilstm", "trial": 1, "value": 0.015, "hp": {"lr": 0.0008447604824703036, "batch_size": 128, "dropout": 0.2881402993615142, "hidden": 128, "layers": 2}}
+{"time": "2026-11-22T00:32:44", "kind": "run_start", "run_key": "optuna/fold0/bilstm/trial002/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:33:08", "kind": "run_done", "run_key": "optuna/fold0/bilstm/trial002/inner0", "best_val_ap": 0.0177, "best_epoch": 1, "minutes": 0.4}
+{"time": "2026-11-22T00:33:08", "kind": "optuna_trial", "fold": 0, "arch": "bilstm", "trial": 2, "value": 0.0177, "hp": {"lr": 0.00044742221054912224, "batch_size": 64, "dropout": 0.19078191573691436, "hidden": 32, "layers": 2}}
+{"time": "2026-11-22T00:33:08", "kind": "run_start", "run_key": "optuna/fold0/bilstm/trial003/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:33:29", "kind": "run_done", "run_key": "optuna/fold0/bilstm/trial003/inner0", "best_val_ap": 0.0103, "best_epoch": 4, "minutes": 0.3}
+{"time": "2026-11-22T00:33:29", "kind": "optuna_trial", "fold": 0, "arch": "bilstm", "trial": 3, "value": 0.0103, "hp": {"lr": 0.0003301777893141728, "batch_size": 64, "dropout": 0.16757137816692508, "hidden": 32, "layers": 1}}
+{"time": "2026-11-22T00:33:29", "kind": "run_start", "run_key": "optuna/fold0/bilstm/trial004/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:33:52", "kind": "run_done", "run_key": "optuna/fold0/bilstm/trial004/inner0", "best_val_ap": 0.012, "best_epoch": 0, "minutes": 0.4}
+{"time": "2026-11-22T00:33:52", "kind": "optuna_trial", "fold": 0, "arch": "bilstm", "trial": 4, "value": 0.012, "hp": {"lr": 0.00010814760081117756, "batch_size": 64, "dropout": 0.4806062867345845, "hidden": 128, "layers": 1}}
+{"time": "2026-11-22T00:33:52", "kind": "hp_frozen", "fold": 0, "arch": "bilstm", "trial": 2, "inner_val_ap": 0.0177}
+{"time": "2026-11-22T00:33:52", "kind": "run_start", "run_key": "final/fold0/bilstm/bce/train", "arch": "bilstm", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:35:03", "kind": "run_done", "run_key": "final/fold0/bilstm/bce/train", "best_val_ap": 0.0162, "best_epoch": 14, "minutes": 1.2}
+{"time": "2026-11-22T00:35:03", "kind": "final_done", "fold": 0, "arch": "bilstm", "arm": "bce", "inner_val_ap": 0.0162, "threshold": 0.00803}
+{"time": "2026-11-22T00:35:03", "kind": "run_start", "run_key": "final/fold0/bilstm/wbce/train", "arch": "bilstm", "arm": "wbce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:35:24", "kind": "run_done", "run_key": "final/fold0/bilstm/wbce/train", "best_val_ap": 0.012, "best_epoch": 0, "minutes": 0.4}
+{"time": "2026-11-22T00:35:24", "kind": "final_done", "fold": 0, "arch": "bilstm", "arm": "wbce", "inner_val_ap": 0.012, "threshold": 0.28291}
+{"time": "2026-11-22T00:35:24", "kind": "run_start", "run_key": "final/fold0/bilstm/focal/train", "arch": "bilstm", "arm": "focal", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:36:25", "kind": "run_done", "run_key": "final/fold0/bilstm/focal/train", "best_val_ap": 0.0119, "best_epoch": 11, "minutes": 1.0}
+{"time": "2026-11-22T00:36:25", "kind": "final_done", "fold": 0, "arch": "bilstm", "arm": "focal", "inner_val_ap": 0.0119, "threshold": 0.17939}
+{"time": "2026-11-22T00:36:25", "kind": "run_start", "run_key": "final/fold0/bilstm/balanced/train", "arch": "bilstm", "arm": "balanced", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:36:53", "kind": "run_done", "run_key": "final/fold0/bilstm/balanced/train", "best_val_ap": 0.0137, "best_epoch": 2, "minutes": 0.5}
+{"time": "2026-11-22T00:36:53", "kind": "final_done", "fold": 0, "arch": "bilstm", "arm": "balanced", "inner_val_ap": 0.0137, "threshold": 0.58901}
+{"time": "2026-11-22T00:36:54", "kind": "run_start", "run_key": "optuna/fold0/hybrid/trial000/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:37:33", "kind": "run_done", "run_key": "optuna/fold0/hybrid/trial000/inner0", "best_val_ap": 0.0118, "best_epoch": 0, "minutes": 0.7}
+{"time": "2026-11-22T00:37:33", "kind": "optuna_trial", "fold": 0, "arch": "hybrid", "trial": 0, "value": 0.0118, "hp": {"lr": 0.001438187220991522, "batch_size": 128, "dropout": 0.22523077425267193, "filters": 32, "kernel": 3, "hidden": 128, "layers": 2, "d_model": 64, "heads": 2}}
+{"time": "2026-11-22T00:37:33", "kind": "run_start", "run_key": "optuna/fold0/hybrid/trial001/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:38:53", "kind": "run_done", "run_key": "optuna/fold0/hybrid/trial001/inner0", "best_val_ap": 0.0108, "best_epoch": 2, "minutes": 1.3}
+{"time": "2026-11-22T00:38:53", "kind": "optuna_trial", "fold": 0, "arch": "hybrid", "trial": 1, "value": 0.0108, "hp": {"lr": 0.00011302107731714642, "batch_size": 128, "dropout": 0.20496607857127885, "filters": 32, "kernel": 5, "hidden": 128, "layers": 2, "d_model": 64, "heads": 8}}
+{"time": "2026-11-22T00:38:53", "kind": "run_start", "run_key": "optuna/fold0/hybrid/trial002/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:40:37", "kind": "run_done", "run_key": "optuna/fold0/hybrid/trial002/inner0", "best_val_ap": 0.011, "best_epoch": 2, "minutes": 1.7}
+{"time": "2026-11-22T00:40:37", "kind": "optuna_trial", "fold": 0, "arch": "hybrid", "trial": 2, "value": 0.011, "hp": {"lr": 0.00010821910378788283, "batch_size": 32, "dropout": 0.1258411512359303, "filters": 32, "kernel": 5, "hidden": 32, "layers": 1, "d_model": 128, "heads": 8}}
+{"time": "2026-11-22T00:40:37", "kind": "run_start", "run_key": "optuna/fold0/hybrid/trial003/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:41:22", "kind": "run_done", "run_key": "optuna/fold0/hybrid/trial003/inner0", "best_val_ap": 0.0177, "best_epoch": 0, "minutes": 0.7}
+{"time": "2026-11-22T00:41:22", "kind": "optuna_trial", "fold": 0, "arch": "hybrid", "trial": 3, "value": 0.0177, "hp": {"lr": 0.0006060382932366678, "batch_size": 64, "dropout": 0.12606098414173178, "filters": 32, "kernel": 3, "hidden": 128, "layers": 2, "d_model": 64, "heads": 2}}
+{"time": "2026-11-22T00:41:22", "kind": "run_start", "run_key": "optuna/fold0/hybrid/trial004/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:41:58", "kind": "run_done", "run_key": "optuna/fold0/hybrid/trial004/inner0", "best_val_ap": 0.0223, "best_epoch": 0, "minutes": 0.6}
+{"time": "2026-11-22T00:41:58", "kind": "optuna_trial", "fold": 0, "arch": "hybrid", "trial": 4, "value": 0.0223, "hp": {"lr": 0.000544080752574205, "batch_size": 64, "dropout": 0.453440697284931, "filters": 32, "kernel": 3, "hidden": 32, "layers": 1, "d_model": 64, "heads": 2}}
+{"time": "2026-11-22T00:41:58", "kind": "hp_frozen", "fold": 0, "arch": "hybrid", "trial": 4, "inner_val_ap": 0.0223}
+{"time": "2026-11-22T00:41:58", "kind": "run_start", "run_key": "final/fold0/hybrid/bce/train", "arch": "hybrid", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:42:35", "kind": "run_done", "run_key": "final/fold0/hybrid/bce/train", "best_val_ap": 0.0342, "best_epoch": 0, "minutes": 0.6}
+{"time": "2026-11-22T00:42:37", "kind": "final_done", "fold": 0, "arch": "hybrid", "arm": "bce", "inner_val_ap": 0.0342, "threshold": 0.00894}
+{"time": "2026-11-22T00:42:37", "kind": "run_start", "run_key": "final/fold0/hybrid/wbce/train", "arch": "hybrid", "arm": "wbce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:43:18", "kind": "run_done", "run_key": "final/fold0/hybrid/wbce/train", "best_val_ap": 0.0165, "best_epoch": 1, "minutes": 0.7}
+{"time": "2026-11-22T00:43:19", "kind": "final_done", "fold": 0, "arch": "hybrid", "arm": "wbce", "inner_val_ap": 0.0165, "threshold": 0.03665}
+{"time": "2026-11-22T00:43:19", "kind": "run_start", "run_key": "final/fold0/hybrid/focal/train", "arch": "hybrid", "arm": "focal", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:44:02", "kind": "run_done", "run_key": "final/fold0/hybrid/focal/train", "best_val_ap": 0.0127, "best_epoch": 1, "minutes": 0.7}
+{"time": "2026-11-22T00:44:02", "kind": "final_done", "fold": 0, "arch": "hybrid", "arm": "focal", "inner_val_ap": 0.0127, "threshold": 0.13432}
+{"time": "2026-11-22T00:44:03", "kind": "run_start", "run_key": "final/fold0/hybrid/balanced/train", "arch": "hybrid", "arm": "balanced", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:44:39", "kind": "run_done", "run_key": "final/fold0/hybrid/balanced/train", "best_val_ap": 0.0112, "best_epoch": 0, "minutes": 0.6}
+{"time": "2026-11-22T00:44:40", "kind": "final_done", "fold": 0, "arch": "hybrid", "arm": "balanced", "inner_val_ap": 0.0112, "threshold": 0.61382}
+{"time": "2026-11-22T00:44:40", "kind": "run_start", "run_key": "final/fold0/hybrid_noclin/bce/train", "arch": "hybrid_noclin", "arm": "bce", "n_tr": 13160, "n_va": 3361}
+{"time": "2026-11-22T00:45:48", "kind": "run_done", "run_key": "final/fold0/hybrid_noclin/bce/train", "best_val_ap": 0.0146, "best_epoch": 5, "minutes": 1.1}
+{"time": "2026-11-22T00:45:48", "kind": "final_done", "fold": 0, "arch": "hybrid_noclin", "arm": "bce", "inner_val_ap": 0.0146, "threshold": 0.0056}
+{"time": "2026-11-22T00:45:53", "kind": "run_start", "run_key": "optuna/fold1/cnn/trial000/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T00:47:10", "kind": "run_done", "run_key": "optuna/fold1/cnn/trial000/inner0", "best_val_ap": 0.0149, "best_epoch": 16, "minutes": 1.3}
+{"time": "2026-11-22T00:47:10", "kind": "optuna_trial", "fold": 1, "arch": "cnn", "trial": 0, "value": 0.0149, "hp": {"lr": 0.0021500781779085544, "batch_size": 128, "dropout": 0.17995367490925007, "filters": 64, "kernel": 7}}
+{"time": "2026-11-22T00:47:10", "kind": "run_start", "run_key": "optuna/fold1/cnn/trial001/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T00:49:07", "kind": "run_done", "run_key": "optuna/fold1/cnn/trial001/inner0", "best_val_ap": 0.02, "best_epoch": 9, "minutes": 1.9}
+{"time": "2026-11-22T00:49:07", "kind": "optuna_trial", "fold": 1, "arch": "cnn", "trial": 1, "value": 0.02, "hp": {"lr": 0.00017397548367274228, "batch_size": 128, "dropout": 0.45112093437006806, "filters": 128, "kernel": 7}}
+{"time": "2026-11-22T00:49:07", "kind": "run_start", "run_key": "optuna/fold1/cnn/trial002/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T00:49:33", "kind": "run_done", "run_key": "optuna/fold1/cnn/trial002/inner0", "best_val_ap": 0.0082, "best_epoch": 1, "minutes": 0.4}
+{"time": "2026-11-22T00:49:33", "kind": "optuna_trial", "fold": 1, "arch": "cnn", "trial": 2, "value": 0.0082, "hp": {"lr": 0.0001305389734538084, "batch_size": 64, "dropout": 0.44210699583107627, "filters": 32, "kernel": 7}}
+{"time": "2026-11-22T00:49:33", "kind": "run_start", "run_key": "optuna/fold1/cnn/trial003/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T00:51:00", "kind": "run_done", "run_key": "optuna/fold1/cnn/trial003/inner0", "best_val_ap": 0.0079, "best_epoch": 7, "minutes": 1.5}
+{"time": "2026-11-22T00:51:01", "kind": "optuna_trial", "fold": 1, "arch": "cnn", "trial": 3, "value": 0.0079, "hp": {"lr": 0.00020124276328073085, "batch_size": 128, "dropout": 0.3649958859951062, "filters": 128, "kernel": 3}}
+{"time": "2026-11-22T00:51:01", "kind": "run_start", "run_key": "optuna/fold1/cnn/trial004/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T00:52:27", "kind": "run_done", "run_key": "optuna/fold1/cnn/trial004/inner0", "best_val_ap": 0.0171, "best_epoch": 5, "minutes": 1.4}
+{"time": "2026-11-22T00:52:27", "kind": "optuna_trial", "fold": 1, "arch": "cnn", "trial": 4, "value": 0.0171, "hp": {"lr": 0.002258824520363375, "batch_size": 32, "dropout": 0.43608532294796243, "filters": 128, "kernel": 7}}
+{"time": "2026-11-22T00:52:27", "kind": "hp_frozen", "fold": 1, "arch": "cnn", "trial": 1, "inner_val_ap": 0.02}
+{"time": "2026-11-22T00:52:27", "kind": "run_start", "run_key": "final/fold1/cnn/bce/train", "arch": "cnn", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T00:54:05", "kind": "run_done", "run_key": "final/fold1/cnn/bce/train", "best_val_ap": 0.0101, "best_epoch": 9, "minutes": 1.6}
+{"time": "2026-11-22T00:54:08", "kind": "final_done", "fold": 1, "arch": "cnn", "arm": "bce", "inner_val_ap": 0.0101, "threshold": 0.01671}
+{"time": "2026-11-22T00:54:08", "kind": "run_start", "run_key": "final/fold1/cnn/wbce/train", "arch": "cnn", "arm": "wbce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T00:55:16", "kind": "run_done", "run_key": "final/fold1/cnn/wbce/train", "best_val_ap": 0.0088, "best_epoch": 5, "minutes": 1.1}
+{"time": "2026-11-22T00:55:17", "kind": "final_done", "fold": 1, "arch": "cnn", "arm": "wbce", "inner_val_ap": 0.0088, "threshold": 0.17511}
+{"time": "2026-11-22T00:55:17", "kind": "run_start", "run_key": "final/fold1/cnn/focal/train", "arch": "cnn", "arm": "focal", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T00:56:28", "kind": "run_done", "run_key": "final/fold1/cnn/focal/train", "best_val_ap": 0.0086, "best_epoch": 5, "minutes": 1.2}
+{"time": "2026-11-22T00:56:29", "kind": "final_done", "fold": 1, "arch": "cnn", "arm": "focal", "inner_val_ap": 0.0086, "threshold": 0.16129}
+{"time": "2026-11-22T00:56:29", "kind": "run_start", "run_key": "final/fold1/cnn/balanced/train", "arch": "cnn", "arm": "balanced", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T00:58:14", "kind": "run_done", "run_key": "final/fold1/cnn/balanced/train", "best_val_ap": 0.0079, "best_epoch": 10, "minutes": 1.7}
+{"time": "2026-11-22T00:58:16", "kind": "final_done", "fold": 1, "arch": "cnn", "arm": "balanced", "inner_val_ap": 0.0079, "threshold": 0.07464}
+{"time": "2026-11-22T00:58:16", "kind": "run_start", "run_key": "optuna/fold1/lstm/trial000/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T00:58:25", "kind": "run_done", "run_key": "optuna/fold1/lstm/trial000/inner0", "best_val_ap": 0.0137, "best_epoch": 0, "minutes": 0.1}
+{"time": "2026-11-22T00:58:25", "kind": "optuna_trial", "fold": 1, "arch": "lstm", "trial": 0, "value": 0.0137, "hp": {"lr": 0.001229570782146987, "batch_size": 64, "dropout": 0.32732784551223737, "hidden": 32, "layers": 1}}
+{"time": "2026-11-22T00:58:25", "kind": "run_start", "run_key": "optuna/fold1/lstm/trial001/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T00:58:42", "kind": "run_done", "run_key": "optuna/fold1/lstm/trial001/inner0", "best_val_ap": 0.0085, "best_epoch": 0, "minutes": 0.3}
+{"time": "2026-11-22T00:58:42", "kind": "optuna_trial", "fold": 1, "arch": "lstm", "trial": 1, "value": 0.0085, "hp": {"lr": 0.00017663480466147328, "batch_size": 32, "dropout": 0.21185634127985625, "hidden": 32, "layers": 1}}
+{"time": "2026-11-22T00:58:42", "kind": "run_start", "run_key": "optuna/fold1/lstm/trial002/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T00:59:53", "kind": "run_done", "run_key": "optuna/fold1/lstm/trial002/inner0", "best_val_ap": 0.0081, "best_epoch": 17, "minutes": 1.2}
+{"time": "2026-11-22T00:59:53", "kind": "optuna_trial", "fold": 1, "arch": "lstm", "trial": 2, "value": 0.0081, "hp": {"lr": 0.00024349519078539165, "batch_size": 64, "dropout": 0.18813348265700536, "hidden": 128, "layers": 1}}
+{"time": "2026-11-22T00:59:53", "kind": "run_start", "run_key": "optuna/fold1/lstm/trial003/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:00:09", "kind": "run_done", "run_key": "optuna/fold1/lstm/trial003/inner0", "best_val_ap": 0.0097, "best_epoch": 6, "minutes": 0.3}
+{"time": "2026-11-22T01:00:09", "kind": "optuna_trial", "fold": 1, "arch": "lstm", "trial": 3, "value": 0.0097, "hp": {"lr": 0.0019040010565408258, "batch_size": 64, "dropout": 0.38311556931248075, "hidden": 32, "layers": 1}}
+{"time": "2026-11-22T01:00:09", "kind": "run_start", "run_key": "optuna/fold1/lstm/trial004/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:00:32", "kind": "run_done", "run_key": "optuna/fold1/lstm/trial004/inner0", "best_val_ap": 0.0136, "best_epoch": 3, "minutes": 0.4}
+{"time": "2026-11-22T01:00:32", "kind": "optuna_trial", "fold": 1, "arch": "lstm", "trial": 4, "value": 0.0136, "hp": {"lr": 0.0027430247880038273, "batch_size": 64, "dropout": 0.13918252663854971, "hidden": 32, "layers": 2}}
+{"time": "2026-11-22T01:00:32", "kind": "hp_frozen", "fold": 1, "arch": "lstm", "trial": 0, "inner_val_ap": 0.0137}
+{"time": "2026-11-22T01:00:32", "kind": "run_start", "run_key": "final/fold1/lstm/bce/train", "arch": "lstm", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:00:44", "kind": "run_done", "run_key": "final/fold1/lstm/bce/train", "best_val_ap": 0.0129, "best_epoch": 3, "minutes": 0.2}
+{"time": "2026-11-22T01:00:45", "kind": "final_done", "fold": 1, "arch": "lstm", "arm": "bce", "inner_val_ap": 0.0129, "threshold": 0.008}
+{"time": "2026-11-22T01:00:45", "kind": "run_start", "run_key": "final/fold1/lstm/wbce/train", "arch": "lstm", "arm": "wbce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:00:54", "kind": "run_done", "run_key": "final/fold1/lstm/wbce/train", "best_val_ap": 0.0126, "best_epoch": 1, "minutes": 0.2}
+{"time": "2026-11-22T01:00:54", "kind": "final_done", "fold": 1, "arch": "lstm", "arm": "wbce", "inner_val_ap": 0.0126, "threshold": 0.10913}
+{"time": "2026-11-22T01:00:54", "kind": "run_start", "run_key": "final/fold1/lstm/focal/train", "arch": "lstm", "arm": "focal", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:01:03", "kind": "run_done", "run_key": "final/fold1/lstm/focal/train", "best_val_ap": 0.014, "best_epoch": 0, "minutes": 0.1}
+{"time": "2026-11-22T01:01:03", "kind": "final_done", "fold": 1, "arch": "lstm", "arm": "focal", "inner_val_ap": 0.014, "threshold": 0.15228}
+{"time": "2026-11-22T01:01:03", "kind": "run_start", "run_key": "final/fold1/lstm/balanced/train", "arch": "lstm", "arm": "balanced", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:01:20", "kind": "run_done", "run_key": "final/fold1/lstm/balanced/train", "best_val_ap": 0.0122, "best_epoch": 5, "minutes": 0.3}
+{"time": "2026-11-22T01:01:20", "kind": "final_done", "fold": 1, "arch": "lstm", "arm": "balanced", "inner_val_ap": 0.0122, "threshold": 0.74632}
+{"time": "2026-11-22T01:01:20", "kind": "run_start", "run_key": "optuna/fold1/transformer/trial000/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:01:59", "kind": "run_done", "run_key": "optuna/fold1/transformer/trial000/inner0", "best_val_ap": 0.0119, "best_epoch": 0, "minutes": 0.6}
+{"time": "2026-11-22T01:01:59", "kind": "optuna_trial", "fold": 1, "arch": "transformer", "trial": 0, "value": 0.0119, "hp": {"lr": 0.00013736639219553157, "batch_size": 32, "dropout": 0.3844426114188024, "d_model": 64, "heads": 2}}
+{"time": "2026-11-22T01:01:59", "kind": "run_start", "run_key": "optuna/fold1/transformer/trial001/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:02:56", "kind": "run_done", "run_key": "optuna/fold1/transformer/trial001/inner0", "best_val_ap": 0.0084, "best_epoch": 0, "minutes": 0.9}
+{"time": "2026-11-22T01:02:56", "kind": "optuna_trial", "fold": 1, "arch": "transformer", "trial": 1, "value": 0.0084, "hp": {"lr": 0.0007474997236445625, "batch_size": 64, "dropout": 0.3470048900370587, "d_model": 128, "heads": 8}}
+{"time": "2026-11-22T01:02:56", "kind": "run_start", "run_key": "optuna/fold1/transformer/trial002/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:03:51", "kind": "run_done", "run_key": "optuna/fold1/transformer/trial002/inner0", "best_val_ap": 0.0133, "best_epoch": 3, "minutes": 0.9}
+{"time": "2026-11-22T01:03:51", "kind": "optuna_trial", "fold": 1, "arch": "transformer", "trial": 2, "value": 0.0133, "hp": {"lr": 0.0028604614166606117, "batch_size": 128, "dropout": 0.17922325295927047, "d_model": 128, "heads": 4}}
+{"time": "2026-11-22T01:03:51", "kind": "run_start", "run_key": "optuna/fold1/transformer/trial003/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:04:42", "kind": "run_done", "run_key": "optuna/fold1/transformer/trial003/inner0", "best_val_ap": 0.0078, "best_epoch": 2, "minutes": 0.8}
+{"time": "2026-11-22T01:04:42", "kind": "optuna_trial", "fold": 1, "arch": "transformer", "trial": 3, "value": 0.0078, "hp": {"lr": 0.0021465817729617804, "batch_size": 128, "dropout": 0.1651207510850544, "d_model": 128, "heads": 4}}
+{"time": "2026-11-22T01:04:42", "kind": "run_start", "run_key": "optuna/fold1/transformer/trial004/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:05:23", "kind": "run_done", "run_key": "optuna/fold1/transformer/trial004/inner0", "best_val_ap": 0.0083, "best_epoch": 0, "minutes": 0.7}
+{"time": "2026-11-22T01:05:23", "kind": "optuna_trial", "fold": 1, "arch": "transformer", "trial": 4, "value": 0.0083, "hp": {"lr": 0.00020411188067918044, "batch_size": 128, "dropout": 0.43686637281755114, "d_model": 128, "heads": 4}}
+{"time": "2026-11-22T01:05:23", "kind": "hp_frozen", "fold": 1, "arch": "transformer", "trial": 2, "inner_val_ap": 0.0133}
+{"time": "2026-11-22T01:05:23", "kind": "run_start", "run_key": "final/fold1/transformer/bce/train", "arch": "transformer", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:06:02", "kind": "run_done", "run_key": "final/fold1/transformer/bce/train", "best_val_ap": 0.0068, "best_epoch": 0, "minutes": 0.7}
+{"time": "2026-11-22T01:06:03", "kind": "final_done", "fold": 1, "arch": "transformer", "arm": "bce", "inner_val_ap": 0.0068, "threshold": 0.00833}
+{"time": "2026-11-22T01:06:03", "kind": "run_start", "run_key": "final/fold1/transformer/wbce/train", "arch": "transformer", "arm": "wbce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:07:32", "kind": "run_done", "run_key": "final/fold1/transformer/wbce/train", "best_val_ap": 0.0098, "best_epoch": 8, "minutes": 1.5}
+{"time": "2026-11-22T01:07:33", "kind": "final_done", "fold": 1, "arch": "transformer", "arm": "wbce", "inner_val_ap": 0.0098, "threshold": 0.43317}
+{"time": "2026-11-22T01:07:33", "kind": "run_start", "run_key": "final/fold1/transformer/focal/train", "arch": "transformer", "arm": "focal", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:08:12", "kind": "run_done", "run_key": "final/fold1/transformer/focal/train", "best_val_ap": 0.0077, "best_epoch": 0, "minutes": 0.6}
+{"time": "2026-11-22T01:08:13", "kind": "final_done", "fold": 1, "arch": "transformer", "arm": "focal", "inner_val_ap": 0.0077, "threshold": 0.13788}
+{"time": "2026-11-22T01:08:13", "kind": "run_start", "run_key": "final/fold1/transformer/balanced/train", "arch": "transformer", "arm": "balanced", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:08:50", "kind": "run_done", "run_key": "final/fold1/transformer/balanced/train", "best_val_ap": 0.0106, "best_epoch": 0, "minutes": 0.6}
+{"time": "2026-11-22T01:08:50", "kind": "final_done", "fold": 1, "arch": "transformer", "arm": "balanced", "inner_val_ap": 0.0106, "threshold": 0.85669}
+{"time": "2026-11-22T01:08:51", "kind": "run_start", "run_key": "optuna/fold1/bilstm/trial000/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:09:11", "kind": "run_done", "run_key": "optuna/fold1/bilstm/trial000/inner0", "best_val_ap": 0.0106, "best_epoch": 0, "minutes": 0.3}
+{"time": "2026-11-22T01:09:11", "kind": "optuna_trial", "fold": 1, "arch": "bilstm", "trial": 0, "value": 0.0106, "hp": {"lr": 0.0002618709217517409, "batch_size": 64, "dropout": 0.3609030214640562, "hidden": 32, "layers": 2}}
+{"time": "2026-11-22T01:09:11", "kind": "run_start", "run_key": "optuna/fold1/bilstm/trial001/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:10:10", "kind": "run_done", "run_key": "optuna/fold1/bilstm/trial001/inner0", "best_val_ap": 0.0083, "best_epoch": 7, "minutes": 1.0}
+{"time": "2026-11-22T01:10:10", "kind": "optuna_trial", "fold": 1, "arch": "bilstm", "trial": 1, "value": 0.0083, "hp": {"lr": 0.0005391181081896327, "batch_size": 32, "dropout": 0.1368775142153111, "hidden": 64, "layers": 1}}
+{"time": "2026-11-22T01:10:10", "kind": "run_start", "run_key": "optuna/fold1/bilstm/trial002/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:10:20", "kind": "run_done", "run_key": "optuna/fold1/bilstm/trial002/inner0", "best_val_ap": 0.0205, "best_epoch": 1, "minutes": 0.2}
+{"time": "2026-11-22T01:10:20", "kind": "optuna_trial", "fold": 1, "arch": "bilstm", "trial": 2, "value": 0.0205, "hp": {"lr": 0.0004581811244572208, "batch_size": 128, "dropout": 0.13086030968797455, "hidden": 32, "layers": 1}}
+{"time": "2026-11-22T01:10:20", "kind": "run_start", "run_key": "optuna/fold1/bilstm/trial003/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:10:29", "kind": "run_done", "run_key": "optuna/fold1/bilstm/trial003/inner0", "best_val_ap": 0.0202, "best_epoch": 0, "minutes": 0.2}
+{"time": "2026-11-22T01:10:29", "kind": "optuna_trial", "fold": 1, "arch": "bilstm", "trial": 3, "value": 0.0202, "hp": {"lr": 0.002600312229240252, "batch_size": 128, "dropout": 0.3011136825567896, "hidden": 32, "layers": 1}}
+{"time": "2026-11-22T01:10:30", "kind": "run_start", "run_key": "optuna/fold1/bilstm/trial004/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:39:30", "kind": "run_done", "run_key": "optuna/fold1/bilstm/trial004/inner0", "best_val_ap": 0.0144, "best_epoch": 4, "minutes": 29.0}
+{"time": "2026-11-22T01:39:30", "kind": "optuna_trial", "fold": 1, "arch": "bilstm", "trial": 4, "value": 0.0144, "hp": {"lr": 0.00011457807396504616, "batch_size": 128, "dropout": 0.24514611190523644, "hidden": 32, "layers": 2}}
+{"time": "2026-11-22T01:39:30", "kind": "hp_frozen", "fold": 1, "arch": "bilstm", "trial": 2, "inner_val_ap": 0.0205}
+{"time": "2026-11-22T01:39:30", "kind": "run_start", "run_key": "final/fold1/bilstm/bce/train", "arch": "bilstm", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T01:56:58", "kind": "run_done", "run_key": "final/fold1/bilstm/bce/train", "best_val_ap": 0.0169, "best_epoch": 1, "minutes": 17.5}
+{"time": "2026-11-22T01:56:59", "kind": "final_done", "fold": 1, "arch": "bilstm", "arm": "bce", "inner_val_ap": 0.0169, "threshold": 0.00825}
+{"time": "2026-11-22T01:56:59", "kind": "run_start", "run_key": "final/fold1/bilstm/wbce/train", "arch": "bilstm", "arm": "wbce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T02:11:41", "kind": "session_start", "run_root": "C:\\Users\\ATILLAMERCIMEK\\Desktop\\bengu_tez\\JNU_CTG_Tez\\runs\\full_7b2fd30341", "device": "NVIDIA GeForce RTX 3060 Laptop GPU"}
+{"time": "2026-11-22T02:11:41", "kind": "legacy_inventory", "n_files": 0}
+{"time": "2026-11-22T02:11:49", "kind": "splits_ready", "split_hash": "72197ea719ab", "n_patients": 12568, "n_pos_patients": 91}
+{"time": "2026-11-22T02:11:53", "kind": "sanity_ok", "n": 24}
+{"time": "2026-11-22T02:11:57", "kind": "resume", "run_key": "final/fold1/bilstm/wbce/train", "from_epoch": 5, "best_ap": 0.0089}
+{"time": "2026-11-22T02:11:59", "kind": "run_done", "run_key": "final/fold1/bilstm/wbce/train", "best_val_ap": 0.0089, "best_epoch": 0, "minutes": 14.3}
+{"time": "2026-11-22T02:11:59", "kind": "final_done", "fold": 1, "arch": "bilstm", "arm": "wbce", "inner_val_ap": 0.0089, "threshold": 0.49784}
+{"time": "2026-11-22T02:11:59", "kind": "run_start", "run_key": "final/fold1/bilstm/focal/train", "arch": "bilstm", "arm": "focal", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T02:12:09", "kind": "run_done", "run_key": "final/fold1/bilstm/focal/train", "best_val_ap": 0.0084, "best_epoch": 0, "minutes": 0.2}
+{"time": "2026-11-22T02:12:09", "kind": "final_done", "fold": 1, "arch": "bilstm", "arm": "focal", "inner_val_ap": 0.0084, "threshold": 0.15393}
+{"time": "2026-11-22T02:12:10", "kind": "run_start", "run_key": "final/fold1/bilstm/balanced/train", "arch": "bilstm", "arm": "balanced", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T02:12:24", "kind": "run_done", "run_key": "final/fold1/bilstm/balanced/train", "best_val_ap": 0.0095, "best_epoch": 1, "minutes": 0.2}
+{"time": "2026-11-22T02:12:24", "kind": "final_done", "fold": 1, "arch": "bilstm", "arm": "balanced", "inner_val_ap": 0.0095, "threshold": 0.68032}
+{"time": "2026-11-22T02:12:26", "kind": "run_start", "run_key": "optuna/fold1/hybrid/trial000/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T02:13:40", "kind": "run_done", "run_key": "optuna/fold1/hybrid/trial000/inner0", "best_val_ap": 0.0129, "best_epoch": 0, "minutes": 1.2}
+{"time": "2026-11-22T02:13:40", "kind": "optuna_trial", "fold": 1, "arch": "hybrid", "trial": 0, "value": 0.0129, "hp": {"lr": 0.0005442118999216838, "batch_size": 32, "dropout": 0.2335418479123672, "filters": 32, "kernel": 3, "hidden": 64, "layers": 2, "d_model": 128, "heads": 4}}
+{"time": "2026-11-22T02:13:40", "kind": "run_start", "run_key": "optuna/fold1/hybrid/trial001/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T02:14:55", "kind": "run_done", "run_key": "optuna/fold1/hybrid/trial001/inner0", "best_val_ap": 0.0162, "best_epoch": 0, "minutes": 1.2}
+{"time": "2026-11-22T02:14:55", "kind": "optuna_trial", "fold": 1, "arch": "hybrid", "trial": 1, "value": 0.0162, "hp": {"lr": 0.0011439525644658841, "batch_size": 32, "dropout": 0.44238608511165256, "filters": 64, "kernel": 7, "hidden": 32, "layers": 2, "d_model": 128, "heads": 2}}
+{"time": "2026-11-22T02:14:55", "kind": "run_start", "run_key": "optuna/fold1/hybrid/trial002/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T02:15:49", "kind": "run_done", "run_key": "optuna/fold1/hybrid/trial002/inner0", "best_val_ap": 0.0281, "best_epoch": 0, "minutes": 0.9}
+{"time": "2026-11-22T02:15:49", "kind": "optuna_trial", "fold": 1, "arch": "hybrid", "trial": 2, "value": 0.0281, "hp": {"lr": 0.0009429485194832576, "batch_size": 64, "dropout": 0.39572421818302095, "filters": 64, "kernel": 5, "hidden": 64, "layers": 1, "d_model": 64, "heads": 4}}
+{"time": "2026-11-22T02:15:49", "kind": "run_start", "run_key": "optuna/fold1/hybrid/trial003/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T02:16:55", "kind": "run_done", "run_key": "optuna/fold1/hybrid/trial003/inner0", "best_val_ap": 0.0116, "best_epoch": 0, "minutes": 1.1}
+{"time": "2026-11-22T02:16:55", "kind": "optuna_trial", "fold": 1, "arch": "hybrid", "trial": 3, "value": 0.0116, "hp": {"lr": 0.0014908014148195155, "batch_size": 64, "dropout": 0.3129206971926644, "filters": 64, "kernel": 5, "hidden": 64, "layers": 1, "d_model": 64, "heads": 8}}
+{"time": "2026-11-22T02:16:55", "kind": "run_start", "run_key": "optuna/fold1/hybrid/trial004/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T02:18:17", "kind": "run_done", "run_key": "optuna/fold1/hybrid/trial004/inner0", "best_val_ap": 0.0106, "best_epoch": 5, "minutes": 1.4}
+{"time": "2026-11-22T02:18:17", "kind": "optuna_trial", "fold": 1, "arch": "hybrid", "trial": 4, "value": 0.0106, "hp": {"lr": 0.00013880773668070387, "batch_size": 64, "dropout": 0.32066411118782245, "filters": 64, "kernel": 5, "hidden": 64, "layers": 1, "d_model": 64, "heads": 2}}
+{"time": "2026-11-22T02:18:17", "kind": "hp_frozen", "fold": 1, "arch": "hybrid", "trial": 2, "inner_val_ap": 0.0281}
+{"time": "2026-11-22T02:18:18", "kind": "run_start", "run_key": "final/fold1/hybrid/bce/train", "arch": "hybrid", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T02:19:09", "kind": "run_done", "run_key": "final/fold1/hybrid/bce/train", "best_val_ap": 0.01, "best_epoch": 0, "minutes": 0.9}
+{"time": "2026-11-22T02:19:11", "kind": "final_done", "fold": 1, "arch": "hybrid", "arm": "bce", "inner_val_ap": 0.01, "threshold": 0.00885}
+{"time": "2026-11-22T02:19:11", "kind": "run_start", "run_key": "final/fold1/hybrid/wbce/train", "arch": "hybrid", "arm": "wbce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T02:20:03", "kind": "run_done", "run_key": "final/fold1/hybrid/wbce/train", "best_val_ap": 0.0091, "best_epoch": 0, "minutes": 0.8}
+{"time": "2026-11-22T02:20:04", "kind": "final_done", "fold": 1, "arch": "hybrid", "arm": "wbce", "inner_val_ap": 0.0091, "threshold": 0.08108}
+{"time": "2026-11-22T02:20:04", "kind": "run_start", "run_key": "final/fold1/hybrid/focal/train", "arch": "hybrid", "arm": "focal", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T02:20:56", "kind": "run_done", "run_key": "final/fold1/hybrid/focal/train", "best_val_ap": 0.0129, "best_epoch": 0, "minutes": 0.9}
+{"time": "2026-11-22T02:20:57", "kind": "final_done", "fold": 1, "arch": "hybrid", "arm": "focal", "inner_val_ap": 0.0129, "threshold": 0.14427}
+{"time": "2026-11-22T02:20:57", "kind": "run_start", "run_key": "final/fold1/hybrid/balanced/train", "arch": "hybrid", "arm": "balanced", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T02:22:26", "kind": "run_done", "run_key": "final/fold1/hybrid/balanced/train", "best_val_ap": 0.0256, "best_epoch": 4, "minutes": 1.5}
+{"time": "2026-11-22T02:22:27", "kind": "final_done", "fold": 1, "arch": "hybrid", "arm": "balanced", "inner_val_ap": 0.0256, "threshold": 0.9721}
+{"time": "2026-11-22T02:22:28", "kind": "run_start", "run_key": "final/fold1/hybrid_noclin/bce/train", "arch": "hybrid_noclin", "arm": "bce", "n_tr": 13209, "n_va": 3388}
+{"time": "2026-11-22T02:23:44", "kind": "run_done", "run_key": "final/fold1/hybrid_noclin/bce/train", "best_val_ap": 0.0094, "best_epoch": 3, "minutes": 1.3}
+{"time": "2026-11-22T02:23:45", "kind": "final_done", "fold": 1, "arch": "hybrid_noclin", "arm": "bce", "inner_val_ap": 0.0094, "threshold": 0.00726}
+{"time": "2026-11-22T02:23:49", "kind": "run_start", "run_key": "optuna/fold2/cnn/trial000/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:24:38", "kind": "run_done", "run_key": "optuna/fold2/cnn/trial000/inner0", "best_val_ap": 0.0198, "best_epoch": 0, "minutes": 0.8}
+{"time": "2026-11-22T02:24:38", "kind": "optuna_trial", "fold": 2, "arch": "cnn", "trial": 0, "value": 0.0198, "hp": {"lr": 0.001026514087122894, "batch_size": 64, "dropout": 0.23472302951619356, "filters": 128, "kernel": 3}}
+{"time": "2026-11-22T02:24:38", "kind": "run_start", "run_key": "optuna/fold2/cnn/trial001/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:25:03", "kind": "run_done", "run_key": "optuna/fold2/cnn/trial001/inner0", "best_val_ap": 0.0173, "best_epoch": 2, "minutes": 0.4}
+{"time": "2026-11-22T02:25:03", "kind": "optuna_trial", "fold": 2, "arch": "cnn", "trial": 1, "value": 0.0173, "hp": {"lr": 0.0025070585655861104, "batch_size": 128, "dropout": 0.12498997853584269, "filters": 32, "kernel": 3}}
+{"time": "2026-11-22T02:25:03", "kind": "run_start", "run_key": "optuna/fold2/cnn/trial002/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:26:15", "kind": "run_done", "run_key": "optuna/fold2/cnn/trial002/inner0", "best_val_ap": 0.0144, "best_epoch": 7, "minutes": 1.2}
+{"time": "2026-11-22T02:26:15", "kind": "optuna_trial", "fold": 2, "arch": "cnn", "trial": 2, "value": 0.0144, "hp": {"lr": 0.00012003366741230014, "batch_size": 32, "dropout": 0.10364202242008243, "filters": 64, "kernel": 3}}
+{"time": "2026-11-22T02:26:15", "kind": "run_start", "run_key": "optuna/fold2/cnn/trial003/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:27:02", "kind": "run_done", "run_key": "optuna/fold2/cnn/trial003/inner0", "best_val_ap": 0.0118, "best_epoch": 1, "minutes": 0.8}
+{"time": "2026-11-22T02:27:02", "kind": "optuna_trial", "fold": 2, "arch": "cnn", "trial": 3, "value": 0.0118, "hp": {"lr": 0.0020015036825357774, "batch_size": 64, "dropout": 0.21605288829976307, "filters": 128, "kernel": 3}}
+{"time": "2026-11-22T02:27:03", "kind": "run_start", "run_key": "optuna/fold2/cnn/trial004/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:28:36", "kind": "run_done", "run_key": "optuna/fold2/cnn/trial004/inner0", "best_val_ap": 0.0171, "best_epoch": 5, "minutes": 1.6}
+{"time": "2026-11-22T02:28:36", "kind": "optuna_trial", "fold": 2, "arch": "cnn", "trial": 4, "value": 0.0171, "hp": {"lr": 0.0003590129417338429, "batch_size": 64, "dropout": 0.4869677731903766, "filters": 128, "kernel": 7}}
+{"time": "2026-11-22T02:28:36", "kind": "hp_frozen", "fold": 2, "arch": "cnn", "trial": 0, "inner_val_ap": 0.0198}
+{"time": "2026-11-22T02:28:37", "kind": "run_start", "run_key": "final/fold2/cnn/bce/train", "arch": "cnn", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:29:39", "kind": "run_done", "run_key": "final/fold2/cnn/bce/train", "best_val_ap": 0.0153, "best_epoch": 3, "minutes": 1.0}
+{"time": "2026-11-22T02:29:43", "kind": "final_done", "fold": 2, "arch": "cnn", "arm": "bce", "inner_val_ap": 0.0153, "threshold": 0.00552}
+{"time": "2026-11-22T02:29:43", "kind": "run_start", "run_key": "final/fold2/cnn/wbce/train", "arch": "cnn", "arm": "wbce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:30:46", "kind": "run_done", "run_key": "final/fold2/cnn/wbce/train", "best_val_ap": 0.0151, "best_epoch": 3, "minutes": 1.0}
+{"time": "2026-11-22T02:30:48", "kind": "final_done", "fold": 2, "arch": "cnn", "arm": "wbce", "inner_val_ap": 0.0151, "threshold": 0.02704}
+{"time": "2026-11-22T02:30:48", "kind": "run_start", "run_key": "final/fold2/cnn/focal/train", "arch": "cnn", "arm": "focal", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:32:06", "kind": "session_start", "run_root": "C:\\Users\\ATILLAMERCIMEK\\Desktop\\bengu_tez\\JNU_CTG_Tez\\runs\\full_7b2fd30341", "device": "NVIDIA GeForce RTX 3060 Laptop GPU"}
+{"time": "2026-11-22T02:32:06", "kind": "legacy_inventory", "n_files": 0}
+{"time": "2026-11-22T02:32:15", "kind": "splits_ready", "split_hash": "72197ea719ab", "n_patients": 12568, "n_pos_patients": 91}
+{"time": "2026-11-22T02:32:19", "kind": "sanity_ok", "n": 24}
+{"time": "2026-11-22T02:32:21", "kind": "run_start", "run_key": "final/fold2/cnn/focal/train", "arch": "cnn", "arm": "focal", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:33:30", "kind": "run_done", "run_key": "final/fold2/cnn/focal/train", "best_val_ap": 0.0123, "best_epoch": 3, "minutes": 1.1}
+{"time": "2026-11-22T02:33:33", "kind": "final_done", "fold": 2, "arch": "cnn", "arm": "focal", "inner_val_ap": 0.0123, "threshold": 0.13217}
+{"time": "2026-11-22T02:33:33", "kind": "run_start", "run_key": "final/fold2/cnn/balanced/train", "arch": "cnn", "arm": "balanced", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:34:52", "kind": "run_done", "run_key": "final/fold2/cnn/balanced/train", "best_val_ap": 0.0154, "best_epoch": 6, "minutes": 1.3}
+{"time": "2026-11-22T02:34:53", "kind": "final_done", "fold": 2, "arch": "cnn", "arm": "balanced", "inner_val_ap": 0.0154, "threshold": 0.00435}
+{"time": "2026-11-22T02:34:54", "kind": "run_start", "run_key": "optuna/fold2/lstm/trial000/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:36:34", "kind": "run_done", "run_key": "optuna/fold2/lstm/trial000/inner0", "best_val_ap": 0.0123, "best_epoch": 28, "minutes": 1.7}
+{"time": "2026-11-22T02:36:34", "kind": "optuna_trial", "fold": 2, "arch": "lstm", "trial": 0, "value": 0.0123, "hp": {"lr": 0.00020262947400997782, "batch_size": 32, "dropout": 0.26171199418185387, "hidden": 64, "layers": 1}}
+{"time": "2026-11-22T02:36:34", "kind": "run_start", "run_key": "optuna/fold2/lstm/trial001/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:37:16", "kind": "run_done", "run_key": "optuna/fold2/lstm/trial001/inner0", "best_val_ap": 0.0144, "best_epoch": 2, "minutes": 0.7}
+{"time": "2026-11-22T02:37:16", "kind": "optuna_trial", "fold": 2, "arch": "lstm", "trial": 1, "value": 0.0144, "hp": {"lr": 0.0016028368681355737, "batch_size": 32, "dropout": 0.2834849244065308, "hidden": 64, "layers": 2}}
+{"time": "2026-11-22T02:37:17", "kind": "run_start", "run_key": "optuna/fold2/lstm/trial002/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:38:30", "kind": "run_done", "run_key": "optuna/fold2/lstm/trial002/inner0", "best_val_ap": 0.0105, "best_epoch": 18, "minutes": 1.2}
+{"time": "2026-11-22T02:38:30", "kind": "optuna_trial", "fold": 2, "arch": "lstm", "trial": 2, "value": 0.0105, "hp": {"lr": 0.00014339492022332327, "batch_size": 32, "dropout": 0.1666720276164167, "hidden": 32, "layers": 1}}
+{"time": "2026-11-22T02:38:31", "kind": "run_start", "run_key": "optuna/fold2/lstm/trial003/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:39:09", "kind": "run_done", "run_key": "optuna/fold2/lstm/trial003/inner0", "best_val_ap": 0.0117, "best_epoch": 6, "minutes": 0.6}
+{"time": "2026-11-22T02:39:09", "kind": "optuna_trial", "fold": 2, "arch": "lstm", "trial": 3, "value": 0.0117, "hp": {"lr": 0.0013857608618645472, "batch_size": 32, "dropout": 0.4546770047351192, "hidden": 64, "layers": 1}}
+{"time": "2026-11-22T02:39:10", "kind": "run_start", "run_key": "optuna/fold2/lstm/trial004/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:39:40", "kind": "run_done", "run_key": "optuna/fold2/lstm/trial004/inner0", "best_val_ap": 0.0096, "best_epoch": 0, "minutes": 0.5}
+{"time": "2026-11-22T02:39:40", "kind": "optuna_trial", "fold": 2, "arch": "lstm", "trial": 4, "value": 0.0096, "hp": {"lr": 0.0022190846108179935, "batch_size": 32, "dropout": 0.1519878489367805, "hidden": 64, "layers": 2}}
+{"time": "2026-11-22T02:39:40", "kind": "hp_frozen", "fold": 2, "arch": "lstm", "trial": 1, "inner_val_ap": 0.0144}
+{"time": "2026-11-22T02:39:40", "kind": "run_start", "run_key": "final/fold2/lstm/bce/train", "arch": "lstm", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:40:31", "kind": "run_done", "run_key": "final/fold2/lstm/bce/train", "best_val_ap": 0.0118, "best_epoch": 4, "minutes": 0.8}
+{"time": "2026-11-22T02:40:31", "kind": "final_done", "fold": 2, "arch": "lstm", "arm": "bce", "inner_val_ap": 0.0118, "threshold": 0.00674}
+{"time": "2026-11-22T02:40:31", "kind": "run_start", "run_key": "final/fold2/lstm/wbce/train", "arch": "lstm", "arm": "wbce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:42:11", "kind": "session_start", "run_root": "C:\\Users\\ATILLAMERCIMEK\\Desktop\\bengu_tez\\JNU_CTG_Tez\\runs\\full_7b2fd30341", "device": "NVIDIA GeForce RTX 3060 Laptop GPU"}
+{"time": "2026-11-22T02:42:11", "kind": "legacy_inventory", "n_files": 0}
+{"time": "2026-11-22T02:42:20", "kind": "splits_ready", "split_hash": "72197ea719ab", "n_patients": 12568, "n_pos_patients": 91}
+{"time": "2026-11-22T02:42:23", "kind": "sanity_ok", "n": 24}
+{"time": "2026-11-22T02:42:25", "kind": "resume", "run_key": "final/fold2/lstm/wbce/train", "from_epoch": 16, "best_ap": 0.012}
+{"time": "2026-11-22T02:42:31", "kind": "run_done", "run_key": "final/fold2/lstm/wbce/train", "best_val_ap": 0.012, "best_epoch": 11, "minutes": 1.5}
+{"time": "2026-11-22T02:42:31", "kind": "final_done", "fold": 2, "arch": "lstm", "arm": "wbce", "inner_val_ap": 0.012, "threshold": 0.02691}
+{"time": "2026-11-22T02:42:31", "kind": "run_start", "run_key": "final/fold2/lstm/focal/train", "arch": "lstm", "arm": "focal", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:43:19", "kind": "run_done", "run_key": "final/fold2/lstm/focal/train", "best_val_ap": 0.0124, "best_epoch": 3, "minutes": 0.8}
+{"time": "2026-11-22T02:43:19", "kind": "final_done", "fold": 2, "arch": "lstm", "arm": "focal", "inner_val_ap": 0.0124, "threshold": 0.12946}
+{"time": "2026-11-22T02:43:19", "kind": "run_start", "run_key": "final/fold2/lstm/balanced/train", "arch": "lstm", "arm": "balanced", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:44:19", "kind": "run_done", "run_key": "final/fold2/lstm/balanced/train", "best_val_ap": 0.0124, "best_epoch": 6, "minutes": 1.0}
+{"time": "2026-11-22T02:44:19", "kind": "final_done", "fold": 2, "arch": "lstm", "arm": "balanced", "inner_val_ap": 0.0124, "threshold": 0.55995}
+{"time": "2026-11-22T02:44:20", "kind": "run_start", "run_key": "optuna/fold2/transformer/trial000/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:45:29", "kind": "run_done", "run_key": "optuna/fold2/transformer/trial000/inner0", "best_val_ap": 0.0161, "best_epoch": 4, "minutes": 1.1}
+{"time": "2026-11-22T02:45:29", "kind": "optuna_trial", "fold": 2, "arch": "transformer", "trial": 0, "value": 0.0161, "hp": {"lr": 0.00026876094273103136, "batch_size": 128, "dropout": 0.1289575000638677, "d_model": 128, "heads": 4}}
+{"time": "2026-11-22T02:45:30", "kind": "run_start", "run_key": "optuna/fold2/transformer/trial001/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:46:23", "kind": "run_done", "run_key": "optuna/fold2/transformer/trial001/inner0", "best_val_ap": 0.0163, "best_epoch": 3, "minutes": 0.9}
+{"time": "2026-11-22T02:46:23", "kind": "optuna_trial", "fold": 2, "arch": "transformer", "trial": 1, "value": 0.0163, "hp": {"lr": 0.0011624466913639833, "batch_size": 64, "dropout": 0.1876823933669619, "d_model": 64, "heads": 4}}
+{"time": "2026-11-22T02:46:23", "kind": "run_start", "run_key": "optuna/fold2/transformer/trial002/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:48:21", "kind": "run_done", "run_key": "optuna/fold2/transformer/trial002/inner0", "best_val_ap": 0.0193, "best_epoch": 11, "minutes": 1.9}
+{"time": "2026-11-22T02:48:21", "kind": "optuna_trial", "fold": 2, "arch": "transformer", "trial": 2, "value": 0.0193, "hp": {"lr": 0.0029038047018579193, "batch_size": 128, "dropout": 0.33976277663401966, "d_model": 128, "heads": 4}}
+{"time": "2026-11-22T02:48:21", "kind": "run_start", "run_key": "optuna/fold2/transformer/trial003/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:49:02", "kind": "run_done", "run_key": "optuna/fold2/transformer/trial003/inner0", "best_val_ap": 0.0175, "best_epoch": 0, "minutes": 0.7}
+{"time": "2026-11-22T02:49:02", "kind": "optuna_trial", "fold": 2, "arch": "transformer", "trial": 3, "value": 0.0175, "hp": {"lr": 0.0024195089107132113, "batch_size": 128, "dropout": 0.46583289571734465, "d_model": 128, "heads": 4}}
+{"time": "2026-11-22T02:49:03", "kind": "run_start", "run_key": "optuna/fold2/transformer/trial004/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:52:55", "kind": "run_done", "run_key": "optuna/fold2/transformer/trial004/inner0", "best_val_ap": 0.022, "best_epoch": 22, "minutes": 3.8}
+{"time": "2026-11-22T02:52:55", "kind": "optuna_trial", "fold": 2, "arch": "transformer", "trial": 4, "value": 0.022, "hp": {"lr": 0.00044650469670961445, "batch_size": 32, "dropout": 0.39502964103804544, "d_model": 128, "heads": 2}}
+{"time": "2026-11-22T02:52:55", "kind": "hp_frozen", "fold": 2, "arch": "transformer", "trial": 4, "inner_val_ap": 0.022}
+{"time": "2026-11-22T02:52:55", "kind": "run_start", "run_key": "final/fold2/transformer/bce/train", "arch": "transformer", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:54:17", "kind": "run_done", "run_key": "final/fold2/transformer/bce/train", "best_val_ap": 0.0155, "best_epoch": 4, "minutes": 1.4}
+{"time": "2026-11-22T02:54:18", "kind": "final_done", "fold": 2, "arch": "transformer", "arm": "bce", "inner_val_ap": 0.0155, "threshold": 0.00635}
+{"time": "2026-11-22T02:54:18", "kind": "run_start", "run_key": "final/fold2/transformer/wbce/train", "arch": "transformer", "arm": "wbce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:56:00", "kind": "run_done", "run_key": "final/fold2/transformer/wbce/train", "best_val_ap": 0.0156, "best_epoch": 6, "minutes": 1.7}
+{"time": "2026-11-22T02:56:01", "kind": "final_done", "fold": 2, "arch": "transformer", "arm": "wbce", "inner_val_ap": 0.0156, "threshold": 0.02342}
+{"time": "2026-11-22T02:56:01", "kind": "run_start", "run_key": "final/fold2/transformer/focal/train", "arch": "transformer", "arm": "focal", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:56:51", "kind": "run_done", "run_key": "final/fold2/transformer/focal/train", "best_val_ap": 0.0166, "best_epoch": 0, "minutes": 0.8}
+{"time": "2026-11-22T02:56:52", "kind": "final_done", "fold": 2, "arch": "transformer", "arm": "focal", "inner_val_ap": 0.0166, "threshold": 0.14176}
+{"time": "2026-11-22T02:56:53", "kind": "run_start", "run_key": "final/fold2/transformer/balanced/train", "arch": "transformer", "arm": "balanced", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T02:58:17", "kind": "run_done", "run_key": "final/fold2/transformer/balanced/train", "best_val_ap": 0.0105, "best_epoch": 4, "minutes": 1.4}
+{"time": "2026-11-22T02:58:18", "kind": "final_done", "fold": 2, "arch": "transformer", "arm": "balanced", "inner_val_ap": 0.0105, "threshold": 0.14919}
+{"time": "2026-11-22T02:58:19", "kind": "run_start", "run_key": "optuna/fold2/bilstm/trial000/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:01:30", "kind": "run_done", "run_key": "optuna/fold2/bilstm/trial000/inner0", "best_val_ap": 0.0136, "best_epoch": 17, "minutes": 3.2}
+{"time": "2026-11-22T03:01:30", "kind": "optuna_trial", "fold": 2, "arch": "bilstm", "trial": 0, "value": 0.0136, "hp": {"lr": 0.002185410983267511, "batch_size": 32, "dropout": 0.47700877732002345, "hidden": 64, "layers": 2}}
+{"time": "2026-11-22T03:01:30", "kind": "run_start", "run_key": "optuna/fold2/bilstm/trial001/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:03:27", "kind": "run_done", "run_key": "optuna/fold2/bilstm/trial001/inner0", "best_val_ap": 0.0111, "best_epoch": 8, "minutes": 1.9}
+{"time": "2026-11-22T03:03:27", "kind": "optuna_trial", "fold": 2, "arch": "bilstm", "trial": 1, "value": 0.0111, "hp": {"lr": 0.00037153354192763017, "batch_size": 32, "dropout": 0.3958022475301274, "hidden": 64, "layers": 2}}
+{"time": "2026-11-22T03:03:27", "kind": "run_start", "run_key": "optuna/fold2/bilstm/trial002/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:04:16", "kind": "run_done", "run_key": "optuna/fold2/bilstm/trial002/inner0", "best_val_ap": 0.0138, "best_epoch": 0, "minutes": 0.8}
+{"time": "2026-11-22T03:04:16", "kind": "optuna_trial", "fold": 2, "arch": "bilstm", "trial": 2, "value": 0.0138, "hp": {"lr": 0.0001147744636302043, "batch_size": 32, "dropout": 0.4983508992876978, "hidden": 64, "layers": 2}}
+{"time": "2026-11-22T03:04:16", "kind": "run_start", "run_key": "optuna/fold2/bilstm/trial003/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:05:48", "kind": "run_done", "run_key": "optuna/fold2/bilstm/trial003/inner0", "best_val_ap": 0.0096, "best_epoch": 5, "minutes": 1.5}
+{"time": "2026-11-22T03:05:49", "kind": "optuna_trial", "fold": 2, "arch": "bilstm", "trial": 3, "value": 0.0096, "hp": {"lr": 0.00018930033262956129, "batch_size": 32, "dropout": 0.10032837956814661, "hidden": 64, "layers": 2}}
+{"time": "2026-11-22T03:05:49", "kind": "run_start", "run_key": "optuna/fold2/bilstm/trial004/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:06:33", "kind": "run_done", "run_key": "optuna/fold2/bilstm/trial004/inner0", "best_val_ap": 0.0099, "best_epoch": 0, "minutes": 0.7}
+{"time": "2026-11-22T03:06:33", "kind": "optuna_trial", "fold": 2, "arch": "bilstm", "trial": 4, "value": 0.0099, "hp": {"lr": 0.0009691934444063113, "batch_size": 32, "dropout": 0.3198513551761212, "hidden": 128, "layers": 1}}
+{"time": "2026-11-22T03:06:33", "kind": "hp_frozen", "fold": 2, "arch": "bilstm", "trial": 2, "inner_val_ap": 0.0138}
+{"time": "2026-11-22T03:06:33", "kind": "run_start", "run_key": "final/fold2/bilstm/bce/train", "arch": "bilstm", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:10:51", "kind": "run_done", "run_key": "final/fold2/bilstm/bce/train", "best_val_ap": 0.0145, "best_epoch": 29, "minutes": 4.3}
+{"time": "2026-11-22T03:10:52", "kind": "final_done", "fold": 2, "arch": "bilstm", "arm": "bce", "inner_val_ap": 0.0145, "threshold": 0.00698}
+{"time": "2026-11-22T03:10:52", "kind": "run_start", "run_key": "final/fold2/bilstm/wbce/train", "arch": "bilstm", "arm": "wbce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:12:26", "kind": "run_done", "run_key": "final/fold2/bilstm/wbce/train", "best_val_ap": 0.0085, "best_epoch": 5, "minutes": 1.6}
+{"time": "2026-11-22T03:12:27", "kind": "final_done", "fold": 2, "arch": "bilstm", "arm": "wbce", "inner_val_ap": 0.0085, "threshold": 0.01644}
+{"time": "2026-11-22T03:12:27", "kind": "run_start", "run_key": "final/fold2/bilstm/focal/train", "arch": "bilstm", "arm": "focal", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:13:54", "kind": "run_done", "run_key": "final/fold2/bilstm/focal/train", "best_val_ap": 0.0115, "best_epoch": 4, "minutes": 1.5}
+{"time": "2026-11-22T03:13:55", "kind": "final_done", "fold": 2, "arch": "bilstm", "arm": "focal", "inner_val_ap": 0.0115, "threshold": 0.13249}
+{"time": "2026-11-22T03:13:55", "kind": "run_start", "run_key": "final/fold2/bilstm/balanced/train", "arch": "bilstm", "arm": "balanced", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:14:54", "kind": "run_done", "run_key": "final/fold2/bilstm/balanced/train", "best_val_ap": 0.014, "best_epoch": 1, "minutes": 1.0}
+{"time": "2026-11-22T03:14:55", "kind": "final_done", "fold": 2, "arch": "bilstm", "arm": "balanced", "inner_val_ap": 0.014, "threshold": 0.6385}
+{"time": "2026-11-22T03:14:55", "kind": "run_start", "run_key": "optuna/fold2/hybrid/trial000/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:16:38", "kind": "run_done", "run_key": "optuna/fold2/hybrid/trial000/inner0", "best_val_ap": 0.0121, "best_epoch": 1, "minutes": 1.7}
+{"time": "2026-11-22T03:16:38", "kind": "optuna_trial", "fold": 2, "arch": "hybrid", "trial": 0, "value": 0.0121, "hp": {"lr": 0.0005110932658678764, "batch_size": 32, "dropout": 0.10278275587146474, "filters": 64, "kernel": 7, "hidden": 32, "layers": 2, "d_model": 64, "heads": 8}}
+{"time": "2026-11-22T03:16:38", "kind": "run_start", "run_key": "optuna/fold2/hybrid/trial001/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:17:49", "kind": "run_done", "run_key": "optuna/fold2/hybrid/trial001/inner0", "best_val_ap": 0.0202, "best_epoch": 0, "minutes": 1.2}
+{"time": "2026-11-22T03:17:49", "kind": "optuna_trial", "fold": 2, "arch": "hybrid", "trial": 1, "value": 0.0202, "hp": {"lr": 0.002258944176029821, "batch_size": 128, "dropout": 0.15012890620772035, "filters": 128, "kernel": 5, "hidden": 64, "layers": 1, "d_model": 64, "heads": 4}}
+{"time": "2026-11-22T03:17:49", "kind": "run_start", "run_key": "optuna/fold2/hybrid/trial002/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:19:38", "kind": "run_done", "run_key": "optuna/fold2/hybrid/trial002/inner0", "best_val_ap": 0.0117, "best_epoch": 2, "minutes": 1.8}
+{"time": "2026-11-22T03:19:38", "kind": "optuna_trial", "fold": 2, "arch": "hybrid", "trial": 2, "value": 0.0117, "hp": {"lr": 0.0007342086393154442, "batch_size": 64, "dropout": 0.3738122530057951, "filters": 128, "kernel": 5, "hidden": 64, "layers": 2, "d_model": 128, "heads": 4}}
+{"time": "2026-11-22T03:19:38", "kind": "run_start", "run_key": "optuna/fold2/hybrid/trial003/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:21:48", "kind": "run_done", "run_key": "optuna/fold2/hybrid/trial003/inner0", "best_val_ap": 0.0123, "best_epoch": 6, "minutes": 2.2}
+{"time": "2026-11-22T03:21:48", "kind": "optuna_trial", "fold": 2, "arch": "hybrid", "trial": 3, "value": 0.0123, "hp": {"lr": 0.001973700130221773, "batch_size": 128, "dropout": 0.15025321629690228, "filters": 128, "kernel": 5, "hidden": 128, "layers": 1, "d_model": 64, "heads": 4}}
+{"time": "2026-11-22T03:21:48", "kind": "run_start", "run_key": "optuna/fold2/hybrid/trial004/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:23:17", "kind": "run_done", "run_key": "optuna/fold2/hybrid/trial004/inner0", "best_val_ap": 0.0227, "best_epoch": 2, "minutes": 1.5}
+{"time": "2026-11-22T03:23:17", "kind": "optuna_trial", "fold": 2, "arch": "hybrid", "trial": 4, "value": 0.0227, "hp": {"lr": 0.00015769594055138223, "batch_size": 128, "dropout": 0.38586710162511395, "filters": 128, "kernel": 3, "hidden": 32, "layers": 1, "d_model": 64, "heads": 4}}
+{"time": "2026-11-22T03:23:17", "kind": "hp_frozen", "fold": 2, "arch": "hybrid", "trial": 4, "inner_val_ap": 0.0227}
+{"time": "2026-11-22T03:23:17", "kind": "run_start", "run_key": "final/fold2/hybrid/bce/train", "arch": "hybrid", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:25:08", "kind": "run_done", "run_key": "final/fold2/hybrid/bce/train", "best_val_ap": 0.0187, "best_epoch": 5, "minutes": 1.8}
+{"time": "2026-11-22T03:25:10", "kind": "final_done", "fold": 2, "arch": "hybrid", "arm": "bce", "inner_val_ap": 0.0187, "threshold": 0.0074}
+{"time": "2026-11-22T03:25:11", "kind": "run_start", "run_key": "final/fold2/hybrid/wbce/train", "arch": "hybrid", "arm": "wbce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:27:22", "kind": "run_done", "run_key": "final/fold2/hybrid/wbce/train", "best_val_ap": 0.02, "best_epoch": 9, "minutes": 2.2}
+{"time": "2026-11-22T03:27:23", "kind": "final_done", "fold": 2, "arch": "hybrid", "arm": "wbce", "inner_val_ap": 0.02, "threshold": 0.2489}
+{"time": "2026-11-22T03:27:23", "kind": "run_start", "run_key": "final/fold2/hybrid/focal/train", "arch": "hybrid", "arm": "focal", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:29:00", "kind": "run_done", "run_key": "final/fold2/hybrid/focal/train", "best_val_ap": 0.0162, "best_epoch": 5, "minutes": 1.6}
+{"time": "2026-11-22T03:29:02", "kind": "final_done", "fold": 2, "arch": "hybrid", "arm": "focal", "inner_val_ap": 0.0162, "threshold": 0.15103}
+{"time": "2026-11-22T03:29:02", "kind": "run_start", "run_key": "final/fold2/hybrid/balanced/train", "arch": "hybrid", "arm": "balanced", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:30:56", "kind": "run_done", "run_key": "final/fold2/hybrid/balanced/train", "best_val_ap": 0.01, "best_epoch": 7, "minutes": 1.9}
+{"time": "2026-11-22T03:30:57", "kind": "final_done", "fold": 2, "arch": "hybrid", "arm": "balanced", "inner_val_ap": 0.01, "threshold": 0.39344}
+{"time": "2026-11-22T03:30:57", "kind": "run_start", "run_key": "final/fold2/hybrid_noclin/bce/train", "arch": "hybrid_noclin", "arm": "bce", "n_tr": 13278, "n_va": 3344}
+{"time": "2026-11-22T03:32:32", "kind": "run_done", "run_key": "final/fold2/hybrid_noclin/bce/train", "best_val_ap": 0.0145, "best_epoch": 5, "minutes": 1.6}
+{"time": "2026-11-22T03:32:34", "kind": "final_done", "fold": 2, "arch": "hybrid_noclin", "arm": "bce", "inner_val_ap": 0.0145, "threshold": 0.00619}
+{"time": "2026-11-22T03:32:37", "kind": "run_start", "run_key": "optuna/fold3/cnn/trial000/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:33:27", "kind": "run_done", "run_key": "optuna/fold3/cnn/trial000/inner0", "best_val_ap": 0.0077, "best_epoch": 5, "minutes": 0.8}
+{"time": "2026-11-22T03:33:27", "kind": "optuna_trial", "fold": 3, "arch": "cnn", "trial": 0, "value": 0.0077, "hp": {"lr": 0.000124756645810763, "batch_size": 32, "dropout": 0.4737123403911011, "filters": 64, "kernel": 3}}
+{"time": "2026-11-22T03:33:27", "kind": "run_start", "run_key": "optuna/fold3/cnn/trial001/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:33:58", "kind": "run_done", "run_key": "optuna/fold3/cnn/trial001/inner0", "best_val_ap": 0.0072, "best_epoch": 1, "minutes": 0.5}
+{"time": "2026-11-22T03:33:58", "kind": "optuna_trial", "fold": 3, "arch": "cnn", "trial": 1, "value": 0.0072, "hp": {"lr": 0.00021936467232429337, "batch_size": 32, "dropout": 0.43169887179365685, "filters": 32, "kernel": 5}}
+{"time": "2026-11-22T03:33:58", "kind": "run_start", "run_key": "optuna/fold3/cnn/trial002/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:35:40", "kind": "run_done", "run_key": "optuna/fold3/cnn/trial002/inner0", "best_val_ap": 0.0074, "best_epoch": 11, "minutes": 1.7}
+{"time": "2026-11-22T03:35:40", "kind": "optuna_trial", "fold": 3, "arch": "cnn", "trial": 2, "value": 0.0074, "hp": {"lr": 0.00010193524072254753, "batch_size": 128, "dropout": 0.3952697567483674, "filters": 128, "kernel": 5}}
+{"time": "2026-11-22T03:35:40", "kind": "run_start", "run_key": "optuna/fold3/cnn/trial003/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:36:04", "kind": "run_done", "run_key": "optuna/fold3/cnn/trial003/inner0", "best_val_ap": 0.0077, "best_epoch": 0, "minutes": 0.4}
+{"time": "2026-11-22T03:36:04", "kind": "optuna_trial", "fold": 3, "arch": "cnn", "trial": 3, "value": 0.0077, "hp": {"lr": 0.001856840087886723, "batch_size": 32, "dropout": 0.2979218286939296, "filters": 64, "kernel": 3}}
+{"time": "2026-11-22T03:36:04", "kind": "run_start", "run_key": "optuna/fold3/cnn/trial004/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:37:05", "kind": "run_done", "run_key": "optuna/fold3/cnn/trial004/inner0", "best_val_ap": 0.0197, "best_epoch": 12, "minutes": 1.0}
+{"time": "2026-11-22T03:37:05", "kind": "optuna_trial", "fold": 3, "arch": "cnn", "trial": 4, "value": 0.0197, "hp": {"lr": 0.00033929949553298356, "batch_size": 64, "dropout": 0.10674266400361049, "filters": 64, "kernel": 3}}
+{"time": "2026-11-22T03:37:05", "kind": "hp_frozen", "fold": 3, "arch": "cnn", "trial": 4, "inner_val_ap": 0.0197}
+{"time": "2026-11-22T03:37:05", "kind": "run_start", "run_key": "final/fold3/cnn/bce/train", "arch": "cnn", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:37:24", "kind": "run_done", "run_key": "final/fold3/cnn/bce/train", "best_val_ap": 0.0082, "best_epoch": 0, "minutes": 0.3}
+{"time": "2026-11-22T03:37:26", "kind": "final_done", "fold": 3, "arch": "cnn", "arm": "bce", "inner_val_ap": 0.0082, "threshold": 0.02465}
+{"time": "2026-11-22T03:37:26", "kind": "run_start", "run_key": "final/fold3/cnn/wbce/train", "arch": "cnn", "arm": "wbce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:37:45", "kind": "run_done", "run_key": "final/fold3/cnn/wbce/train", "best_val_ap": 0.0101, "best_epoch": 0, "minutes": 0.3}
+{"time": "2026-11-22T03:37:46", "kind": "final_done", "fold": 3, "arch": "cnn", "arm": "wbce", "inner_val_ap": 0.0101, "threshold": 0.08745}
+{"time": "2026-11-22T03:37:46", "kind": "run_start", "run_key": "final/fold3/cnn/focal/train", "arch": "cnn", "arm": "focal", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:38:05", "kind": "run_done", "run_key": "final/fold3/cnn/focal/train", "best_val_ap": 0.0139, "best_epoch": 0, "minutes": 0.3}
+{"time": "2026-11-22T03:38:06", "kind": "final_done", "fold": 3, "arch": "cnn", "arm": "focal", "inner_val_ap": 0.0139, "threshold": 0.19714}
+{"time": "2026-11-22T03:38:06", "kind": "run_start", "run_key": "final/fold3/cnn/balanced/train", "arch": "cnn", "arm": "balanced", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:38:43", "kind": "run_done", "run_key": "final/fold3/cnn/balanced/train", "best_val_ap": 0.0144, "best_epoch": 6, "minutes": 0.6}
+{"time": "2026-11-22T03:38:44", "kind": "final_done", "fold": 3, "arch": "cnn", "arm": "balanced", "inner_val_ap": 0.0144, "threshold": 0.10565}
+{"time": "2026-11-22T03:38:45", "kind": "run_start", "run_key": "optuna/fold3/lstm/trial000/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:38:54", "kind": "run_done", "run_key": "optuna/fold3/lstm/trial000/inner0", "best_val_ap": 0.0077, "best_epoch": 0, "minutes": 0.2}
+{"time": "2026-11-22T03:38:54", "kind": "optuna_trial", "fold": 3, "arch": "lstm", "trial": 0, "value": 0.0077, "hp": {"lr": 0.0001290823482756739, "batch_size": 64, "dropout": 0.1956069844155505, "hidden": 64, "layers": 1}}
+{"time": "2026-11-22T03:38:55", "kind": "run_start", "run_key": "optuna/fold3/lstm/trial001/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:39:21", "kind": "run_done", "run_key": "optuna/fold3/lstm/trial001/inner0", "best_val_ap": 0.0088, "best_epoch": 0, "minutes": 0.4}
+{"time": "2026-11-22T03:39:21", "kind": "optuna_trial", "fold": 3, "arch": "lstm", "trial": 1, "value": 0.0088, "hp": {"lr": 0.0001816305542809618, "batch_size": 32, "dropout": 0.3742568646946448, "hidden": 64, "layers": 2}}
+{"time": "2026-11-22T03:39:21", "kind": "run_start", "run_key": "optuna/fold3/lstm/trial002/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:39:48", "kind": "run_done", "run_key": "optuna/fold3/lstm/trial002/inner0", "best_val_ap": 0.0076, "best_epoch": 0, "minutes": 0.4}
+{"time": "2026-11-22T03:39:48", "kind": "optuna_trial", "fold": 3, "arch": "lstm", "trial": 2, "value": 0.0076, "hp": {"lr": 0.00018042063714040783, "batch_size": 32, "dropout": 0.10068642438511799, "hidden": 64, "layers": 2}}
+{"time": "2026-11-22T03:39:48", "kind": "run_start", "run_key": "optuna/fold3/lstm/trial003/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:40:23", "kind": "run_done", "run_key": "optuna/fold3/lstm/trial003/inner0", "best_val_ap": 0.0066, "best_epoch": 2, "minutes": 0.6}
+{"time": "2026-11-22T03:40:23", "kind": "optuna_trial", "fold": 3, "arch": "lstm", "trial": 3, "value": 0.0066, "hp": {"lr": 0.0005187334413975505, "batch_size": 32, "dropout": 0.4783634475310612, "hidden": 64, "layers": 2}}
+{"time": "2026-11-22T03:40:23", "kind": "run_start", "run_key": "optuna/fold3/lstm/trial004/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:40:54", "kind": "run_done", "run_key": "optuna/fold3/lstm/trial004/inner0", "best_val_ap": 0.0062, "best_epoch": 5, "minutes": 0.5}
+{"time": "2026-11-22T03:40:54", "kind": "optuna_trial", "fold": 3, "arch": "lstm", "trial": 4, "value": 0.0062, "hp": {"lr": 0.0014912144227610205, "batch_size": 32, "dropout": 0.4502508369380013, "hidden": 64, "layers": 1}}
+{"time": "2026-11-22T03:40:54", "kind": "hp_frozen", "fold": 3, "arch": "lstm", "trial": 1, "inner_val_ap": 0.0088}
+{"time": "2026-11-22T03:40:54", "kind": "run_start", "run_key": "final/fold3/lstm/bce/train", "arch": "lstm", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:41:20", "kind": "run_done", "run_key": "final/fold3/lstm/bce/train", "best_val_ap": 0.0069, "best_epoch": 0, "minutes": 0.4}
+{"time": "2026-11-22T03:41:20", "kind": "final_done", "fold": 3, "arch": "lstm", "arm": "bce", "inner_val_ap": 0.0069, "threshold": 0.00689}
+{"time": "2026-11-22T03:41:20", "kind": "run_start", "run_key": "final/fold3/lstm/wbce/train", "arch": "lstm", "arm": "wbce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:42:08", "kind": "run_done", "run_key": "final/fold3/lstm/wbce/train", "best_val_ap": 0.006, "best_epoch": 5, "minutes": 0.8}
+{"time": "2026-11-22T03:42:09", "kind": "final_done", "fold": 3, "arch": "lstm", "arm": "wbce", "inner_val_ap": 0.006, "threshold": 0.02581}
+{"time": "2026-11-22T03:42:09", "kind": "run_start", "run_key": "final/fold3/lstm/focal/train", "arch": "lstm", "arm": "focal", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:42:40", "kind": "run_done", "run_key": "final/fold3/lstm/focal/train", "best_val_ap": 0.0067, "best_epoch": 1, "minutes": 0.5}
+{"time": "2026-11-22T03:42:40", "kind": "final_done", "fold": 3, "arch": "lstm", "arm": "focal", "inner_val_ap": 0.0067, "threshold": 0.13218}
+{"time": "2026-11-22T03:42:40", "kind": "run_start", "run_key": "final/fold3/lstm/balanced/train", "arch": "lstm", "arm": "balanced", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:43:58", "kind": "run_done", "run_key": "final/fold3/lstm/balanced/train", "best_val_ap": 0.0101, "best_epoch": 12, "minutes": 1.3}
+{"time": "2026-11-22T03:43:58", "kind": "final_done", "fold": 3, "arch": "lstm", "arm": "balanced", "inner_val_ap": 0.0101, "threshold": 0.51366}
+{"time": "2026-11-22T03:43:58", "kind": "run_start", "run_key": "optuna/fold3/transformer/trial000/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:45:00", "kind": "run_done", "run_key": "optuna/fold3/transformer/trial000/inner0", "best_val_ap": 0.0081, "best_epoch": 3, "minutes": 1.0}
+{"time": "2026-11-22T03:45:00", "kind": "optuna_trial", "fold": 3, "arch": "transformer", "trial": 0, "value": 0.0081, "hp": {"lr": 0.00029083551503093503, "batch_size": 32, "dropout": 0.18991880704894026, "d_model": 128, "heads": 2}}
+{"time": "2026-11-22T03:45:00", "kind": "run_start", "run_key": "optuna/fold3/transformer/trial001/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:45:49", "kind": "run_done", "run_key": "optuna/fold3/transformer/trial001/inner0", "best_val_ap": 0.0104, "best_epoch": 1, "minutes": 0.8}
+{"time": "2026-11-22T03:45:49", "kind": "optuna_trial", "fold": 3, "arch": "transformer", "trial": 1, "value": 0.0104, "hp": {"lr": 0.0029958967977844926, "batch_size": 32, "dropout": 0.41728895178751313, "d_model": 128, "heads": 2}}
+{"time": "2026-11-22T03:45:49", "kind": "run_start", "run_key": "optuna/fold3/transformer/trial002/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:46:25", "kind": "run_done", "run_key": "optuna/fold3/transformer/trial002/inner0", "best_val_ap": 0.0086, "best_epoch": 2, "minutes": 0.6}
+{"time": "2026-11-22T03:46:25", "kind": "optuna_trial", "fold": 3, "arch": "transformer", "trial": 2, "value": 0.0086, "hp": {"lr": 0.00011639202129578316, "batch_size": 128, "dropout": 0.38497994175287154, "d_model": 64, "heads": 4}}
+{"time": "2026-11-22T03:46:26", "kind": "run_start", "run_key": "optuna/fold3/transformer/trial003/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:47:07", "kind": "run_done", "run_key": "optuna/fold3/transformer/trial003/inner0", "best_val_ap": 0.0099, "best_epoch": 0, "minutes": 0.7}
+{"time": "2026-11-22T03:47:07", "kind": "optuna_trial", "fold": 3, "arch": "transformer", "trial": 3, "value": 0.0099, "hp": {"lr": 0.0027480647614966133, "batch_size": 32, "dropout": 0.18304391371599144, "d_model": 128, "heads": 2}}
+{"time": "2026-11-22T03:47:07", "kind": "run_start", "run_key": "optuna/fold3/transformer/trial004/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:48:37", "kind": "run_done", "run_key": "optuna/fold3/transformer/trial004/inner0", "best_val_ap": 0.0142, "best_epoch": 11, "minutes": 1.5}
+{"time": "2026-11-22T03:48:37", "kind": "optuna_trial", "fold": 3, "arch": "transformer", "trial": 4, "value": 0.0142, "hp": {"lr": 0.0010764039450990577, "batch_size": 128, "dropout": 0.4671140795983425, "d_model": 128, "heads": 2}}
+{"time": "2026-11-22T03:48:37", "kind": "hp_frozen", "fold": 3, "arch": "transformer", "trial": 4, "inner_val_ap": 0.0142}
+{"time": "2026-11-22T03:48:37", "kind": "run_start", "run_key": "final/fold3/transformer/bce/train", "arch": "transformer", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:49:40", "kind": "run_done", "run_key": "final/fold3/transformer/bce/train", "best_val_ap": 0.0138, "best_epoch": 6, "minutes": 1.0}
+{"time": "2026-11-22T03:49:41", "kind": "final_done", "fold": 3, "arch": "transformer", "arm": "bce", "inner_val_ap": 0.0138, "threshold": 0.00631}
+{"time": "2026-11-22T03:49:41", "kind": "run_start", "run_key": "final/fold3/transformer/wbce/train", "arch": "transformer", "arm": "wbce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:50:18", "kind": "run_done", "run_key": "final/fold3/transformer/wbce/train", "best_val_ap": 0.0186, "best_epoch": 1, "minutes": 0.6}
+{"time": "2026-11-22T03:50:19", "kind": "final_done", "fold": 3, "arch": "transformer", "arm": "wbce", "inner_val_ap": 0.0186, "threshold": 0.16145}
+{"time": "2026-11-22T03:50:19", "kind": "run_start", "run_key": "final/fold3/transformer/focal/train", "arch": "transformer", "arm": "focal", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:50:51", "kind": "run_done", "run_key": "final/fold3/transformer/focal/train", "best_val_ap": 0.0097, "best_epoch": 0, "minutes": 0.5}
+{"time": "2026-11-22T03:50:52", "kind": "final_done", "fold": 3, "arch": "transformer", "arm": "focal", "inner_val_ap": 0.0097, "threshold": 0.17308}
+{"time": "2026-11-22T03:50:52", "kind": "run_start", "run_key": "final/fold3/transformer/balanced/train", "arch": "transformer", "arm": "balanced", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:52:00", "kind": "run_done", "run_key": "final/fold3/transformer/balanced/train", "best_val_ap": 0.0164, "best_epoch": 7, "minutes": 1.1}
+{"time": "2026-11-22T03:52:01", "kind": "final_done", "fold": 3, "arch": "transformer", "arm": "balanced", "inner_val_ap": 0.0164, "threshold": 0.89716}
+{"time": "2026-11-22T03:52:02", "kind": "run_start", "run_key": "optuna/fold3/bilstm/trial000/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:52:27", "kind": "run_done", "run_key": "optuna/fold3/bilstm/trial000/inner0", "best_val_ap": 0.0072, "best_epoch": 0, "minutes": 0.4}
+{"time": "2026-11-22T03:52:27", "kind": "optuna_trial", "fold": 3, "arch": "bilstm", "trial": 0, "value": 0.0072, "hp": {"lr": 0.0003531049257865096, "batch_size": 32, "dropout": 0.19767397774676768, "hidden": 64, "layers": 1}}
+{"time": "2026-11-22T03:52:27", "kind": "run_start", "run_key": "optuna/fold3/bilstm/trial001/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:53:03", "kind": "run_done", "run_key": "optuna/fold3/bilstm/trial001/inner0", "best_val_ap": 0.0099, "best_epoch": 0, "minutes": 0.6}
+{"time": "2026-11-22T03:53:03", "kind": "optuna_trial", "fold": 3, "arch": "bilstm", "trial": 1, "value": 0.0099, "hp": {"lr": 0.0006085811145863649, "batch_size": 32, "dropout": 0.43468075970533093, "hidden": 32, "layers": 2}}
+{"time": "2026-11-22T03:53:03", "kind": "run_start", "run_key": "optuna/fold3/bilstm/trial002/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:53:17", "kind": "run_done", "run_key": "optuna/fold3/bilstm/trial002/inner0", "best_val_ap": 0.0085, "best_epoch": 0, "minutes": 0.2}
+{"time": "2026-11-22T03:53:17", "kind": "optuna_trial", "fold": 3, "arch": "bilstm", "trial": 2, "value": 0.0085, "hp": {"lr": 0.00010851973674723652, "batch_size": 64, "dropout": 0.3085804792786553, "hidden": 64, "layers": 1}}
+{"time": "2026-11-22T03:53:18", "kind": "run_start", "run_key": "optuna/fold3/bilstm/trial003/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:53:53", "kind": "run_done", "run_key": "optuna/fold3/bilstm/trial003/inner0", "best_val_ap": 0.0112, "best_epoch": 0, "minutes": 0.6}
+{"time": "2026-11-22T03:53:53", "kind": "optuna_trial", "fold": 3, "arch": "bilstm", "trial": 3, "value": 0.0112, "hp": {"lr": 0.0006768486483312311, "batch_size": 32, "dropout": 0.3890025950587115, "hidden": 32, "layers": 2}}
+{"time": "2026-11-22T03:53:53", "kind": "run_start", "run_key": "optuna/fold3/bilstm/trial004/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:54:05", "kind": "run_done", "run_key": "optuna/fold3/bilstm/trial004/inner0", "best_val_ap": 0.0064, "best_epoch": 0, "minutes": 0.2}
+{"time": "2026-11-22T03:54:05", "kind": "optuna_trial", "fold": 3, "arch": "bilstm", "trial": 4, "value": 0.0064, "hp": {"lr": 0.0025447848937856965, "batch_size": 64, "dropout": 0.20656148049029155, "hidden": 32, "layers": 1}}
+{"time": "2026-11-22T03:54:05", "kind": "hp_frozen", "fold": 3, "arch": "bilstm", "trial": 3, "inner_val_ap": 0.0112}
+{"time": "2026-11-22T03:54:06", "kind": "run_start", "run_key": "final/fold3/bilstm/bce/train", "arch": "bilstm", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:54:41", "kind": "run_done", "run_key": "final/fold3/bilstm/bce/train", "best_val_ap": 0.0113, "best_epoch": 0, "minutes": 0.6}
+{"time": "2026-11-22T03:54:42", "kind": "final_done", "fold": 3, "arch": "bilstm", "arm": "bce", "inner_val_ap": 0.0113, "threshold": 0.0091}
+{"time": "2026-11-22T03:54:42", "kind": "run_start", "run_key": "final/fold3/bilstm/wbce/train", "arch": "bilstm", "arm": "wbce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:55:18", "kind": "run_done", "run_key": "final/fold3/bilstm/wbce/train", "best_val_ap": 0.0123, "best_epoch": 0, "minutes": 0.6}
+{"time": "2026-11-22T03:55:18", "kind": "final_done", "fold": 3, "arch": "bilstm", "arm": "wbce", "inner_val_ap": 0.0123, "threshold": 0.04092}
+{"time": "2026-11-22T03:55:18", "kind": "run_start", "run_key": "final/fold3/bilstm/focal/train", "arch": "bilstm", "arm": "focal", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:56:01", "kind": "run_done", "run_key": "final/fold3/bilstm/focal/train", "best_val_ap": 0.0098, "best_epoch": 1, "minutes": 0.7}
+{"time": "2026-11-22T03:56:01", "kind": "final_done", "fold": 3, "arch": "bilstm", "arm": "focal", "inner_val_ap": 0.0098, "threshold": 0.13207}
+{"time": "2026-11-22T03:56:01", "kind": "run_start", "run_key": "final/fold3/bilstm/balanced/train", "arch": "bilstm", "arm": "balanced", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:56:49", "kind": "run_done", "run_key": "final/fold3/bilstm/balanced/train", "best_val_ap": 0.0078, "best_epoch": 2, "minutes": 0.8}
+{"time": "2026-11-22T03:56:49", "kind": "final_done", "fold": 3, "arch": "bilstm", "arm": "balanced", "inner_val_ap": 0.0078, "threshold": 0.75726}
+{"time": "2026-11-22T03:56:50", "kind": "run_start", "run_key": "optuna/fold3/hybrid/trial000/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:57:43", "kind": "run_done", "run_key": "optuna/fold3/hybrid/trial000/inner0", "best_val_ap": 0.0318, "best_epoch": 2, "minutes": 0.9}
+{"time": "2026-11-22T03:57:43", "kind": "optuna_trial", "fold": 3, "arch": "hybrid", "trial": 0, "value": 0.0318, "hp": {"lr": 0.0007530919844615304, "batch_size": 128, "dropout": 0.480281559082145, "filters": 32, "kernel": 5, "hidden": 32, "layers": 2, "d_model": 128, "heads": 2}}
+{"time": "2026-11-22T03:57:44", "kind": "run_start", "run_key": "optuna/fold3/hybrid/trial001/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T03:59:22", "kind": "run_done", "run_key": "optuna/fold3/hybrid/trial001/inner0", "best_val_ap": 0.0115, "best_epoch": 4, "minutes": 1.6}
+{"time": "2026-11-22T03:59:22", "kind": "optuna_trial", "fold": 3, "arch": "hybrid", "trial": 1, "value": 0.0115, "hp": {"lr": 0.0018985597980163411, "batch_size": 128, "dropout": 0.4496096553347698, "filters": 128, "kernel": 5, "hidden": 128, "layers": 2, "d_model": 64, "heads": 4}}
+{"time": "2026-11-22T03:59:23", "kind": "run_start", "run_key": "optuna/fold3/hybrid/trial002/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T04:01:45", "kind": "run_done", "run_key": "optuna/fold3/hybrid/trial002/inner0", "best_val_ap": 0.0283, "best_epoch": 6, "minutes": 2.4}
+{"time": "2026-11-22T04:01:45", "kind": "optuna_trial", "fold": 3, "arch": "hybrid", "trial": 2, "value": 0.0283, "hp": {"lr": 0.00021306920233454102, "batch_size": 32, "dropout": 0.17897157094056923, "filters": 64, "kernel": 5, "hidden": 128, "layers": 2, "d_model": 128, "heads": 2}}
+{"time": "2026-11-22T04:01:46", "kind": "run_start", "run_key": "optuna/fold3/hybrid/trial003/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T04:04:12", "kind": "run_done", "run_key": "optuna/fold3/hybrid/trial003/inner0", "best_val_ap": 0.0083, "best_epoch": 17, "minutes": 2.4}
+{"time": "2026-11-22T04:04:12", "kind": "optuna_trial", "fold": 3, "arch": "hybrid", "trial": 3, "value": 0.0083, "hp": {"lr": 0.00010130097924071339, "batch_size": 128, "dropout": 0.27608500425257654, "filters": 32, "kernel": 5, "hidden": 64, "layers": 1, "d_model": 128, "heads": 2}}
+{"time": "2026-11-22T04:04:12", "kind": "run_start", "run_key": "optuna/fold3/hybrid/trial004/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T04:05:15", "kind": "run_done", "run_key": "optuna/fold3/hybrid/trial004/inner0", "best_val_ap": 0.0197, "best_epoch": 1, "minutes": 1.0}
+{"time": "2026-11-22T04:05:15", "kind": "optuna_trial", "fold": 3, "arch": "hybrid", "trial": 4, "value": 0.0197, "hp": {"lr": 0.0028166543281649475, "batch_size": 128, "dropout": 0.1652069501134351, "filters": 32, "kernel": 5, "hidden": 32, "layers": 1, "d_model": 128, "heads": 8}}
+{"time": "2026-11-22T04:05:15", "kind": "hp_frozen", "fold": 3, "arch": "hybrid", "trial": 0, "inner_val_ap": 0.0318}
+{"time": "2026-11-22T04:05:15", "kind": "run_start", "run_key": "final/fold3/hybrid/bce/train", "arch": "hybrid", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T04:06:07", "kind": "run_done", "run_key": "final/fold3/hybrid/bce/train", "best_val_ap": 0.0176, "best_epoch": 2, "minutes": 0.9}
+{"time": "2026-11-22T04:06:09", "kind": "final_done", "fold": 3, "arch": "hybrid", "arm": "bce", "inner_val_ap": 0.0176, "threshold": 0.00739}
+{"time": "2026-11-22T04:06:09", "kind": "run_start", "run_key": "final/fold3/hybrid/wbce/train", "arch": "hybrid", "arm": "wbce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T04:06:55", "kind": "run_done", "run_key": "final/fold3/hybrid/wbce/train", "best_val_ap": 0.017, "best_epoch": 1, "minutes": 0.8}
+{"time": "2026-11-22T04:06:56", "kind": "final_done", "fold": 3, "arch": "hybrid", "arm": "wbce", "inner_val_ap": 0.017, "threshold": 0.15178}
+{"time": "2026-11-22T04:06:56", "kind": "run_start", "run_key": "final/fold3/hybrid/focal/train", "arch": "hybrid", "arm": "focal", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T04:08:03", "kind": "run_done", "run_key": "final/fold3/hybrid/focal/train", "best_val_ap": 0.0161, "best_epoch": 3, "minutes": 1.1}
+{"time": "2026-11-22T04:08:04", "kind": "final_done", "fold": 3, "arch": "hybrid", "arm": "focal", "inner_val_ap": 0.0161, "threshold": 0.13905}
+{"time": "2026-11-22T04:08:04", "kind": "run_start", "run_key": "final/fold3/hybrid/balanced/train", "arch": "hybrid", "arm": "balanced", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T04:10:34", "kind": "run_done", "run_key": "final/fold3/hybrid/balanced/train", "best_val_ap": 0.0805, "best_epoch": 14, "minutes": 2.5}
+{"time": "2026-11-22T04:10:35", "kind": "final_done", "fold": 3, "arch": "hybrid", "arm": "balanced", "inner_val_ap": 0.0805, "threshold": 0.99961}
+{"time": "2026-11-22T04:10:36", "kind": "run_start", "run_key": "final/fold3/hybrid_noclin/bce/train", "arch": "hybrid_noclin", "arm": "bce", "n_tr": 13298, "n_va": 3235}
+{"time": "2026-11-22T04:12:48", "kind": "run_done", "run_key": "final/fold3/hybrid_noclin/bce/train", "best_val_ap": 0.0105, "best_epoch": 12, "minutes": 2.2}
+{"time": "2026-11-22T04:12:49", "kind": "final_done", "fold": 3, "arch": "hybrid_noclin", "arm": "bce", "inner_val_ap": 0.0105, "threshold": 0.00598}
+{"time": "2026-11-22T04:12:53", "kind": "run_start", "run_key": "optuna/fold4/cnn/trial000/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:13:20", "kind": "run_done", "run_key": "optuna/fold4/cnn/trial000/inner0", "best_val_ap": 0.0129, "best_epoch": 0, "minutes": 0.4}
+{"time": "2026-11-22T04:13:20", "kind": "optuna_trial", "fold": 4, "arch": "cnn", "trial": 0, "value": 0.0129, "hp": {"lr": 0.0003828111383815084, "batch_size": 128, "dropout": 0.41840606655530677, "filters": 64, "kernel": 7}}
+{"time": "2026-11-22T04:13:20", "kind": "run_start", "run_key": "optuna/fold4/cnn/trial001/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:13:57", "kind": "run_done", "run_key": "optuna/fold4/cnn/trial001/inner0", "best_val_ap": 0.0143, "best_epoch": 6, "minutes": 0.6}
+{"time": "2026-11-22T04:13:57", "kind": "optuna_trial", "fold": 4, "arch": "cnn", "trial": 1, "value": 0.0143, "hp": {"lr": 0.0015718741468131975, "batch_size": 64, "dropout": 0.3301075667563672, "filters": 32, "kernel": 3}}
+{"time": "2026-11-22T04:13:58", "kind": "run_start", "run_key": "optuna/fold4/cnn/trial002/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:14:24", "kind": "run_done", "run_key": "optuna/fold4/cnn/trial002/inner0", "best_val_ap": 0.0098, "best_epoch": 0, "minutes": 0.4}
+{"time": "2026-11-22T04:14:24", "kind": "optuna_trial", "fold": 4, "arch": "cnn", "trial": 2, "value": 0.0098, "hp": {"lr": 0.000783731474523413, "batch_size": 128, "dropout": 0.39426438730805846, "filters": 64, "kernel": 5}}
+{"time": "2026-11-22T04:14:24", "kind": "run_start", "run_key": "optuna/fold4/cnn/trial003/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:14:40", "kind": "run_done", "run_key": "optuna/fold4/cnn/trial003/inner0", "best_val_ap": 0.0136, "best_epoch": 0, "minutes": 0.3}
+{"time": "2026-11-22T04:14:40", "kind": "optuna_trial", "fold": 4, "arch": "cnn", "trial": 3, "value": 0.0136, "hp": {"lr": 0.00016856817477067478, "batch_size": 64, "dropout": 0.20608896349086714, "filters": 32, "kernel": 3}}
+{"time": "2026-11-22T04:14:40", "kind": "run_start", "run_key": "optuna/fold4/cnn/trial004/inner0", "arch": "cnn", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:14:56", "kind": "run_done", "run_key": "optuna/fold4/cnn/trial004/inner0", "best_val_ap": 0.0114, "best_epoch": 0, "minutes": 0.3}
+{"time": "2026-11-22T04:14:56", "kind": "optuna_trial", "fold": 4, "arch": "cnn", "trial": 4, "value": 0.0114, "hp": {"lr": 0.0029323590367877155, "batch_size": 64, "dropout": 0.2188760293165338, "filters": 32, "kernel": 3}}
+{"time": "2026-11-22T04:14:56", "kind": "hp_frozen", "fold": 4, "arch": "cnn", "trial": 1, "inner_val_ap": 0.0143}
+{"time": "2026-11-22T04:14:56", "kind": "run_start", "run_key": "final/fold4/cnn/bce/train", "arch": "cnn", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:15:29", "kind": "run_done", "run_key": "final/fold4/cnn/bce/train", "best_val_ap": 0.0083, "best_epoch": 6, "minutes": 0.5}
+{"time": "2026-11-22T04:15:31", "kind": "final_done", "fold": 4, "arch": "cnn", "arm": "bce", "inner_val_ap": 0.0083, "threshold": 0.01365}
+{"time": "2026-11-22T04:15:31", "kind": "run_start", "run_key": "final/fold4/cnn/wbce/train", "arch": "cnn", "arm": "wbce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:16:03", "kind": "run_done", "run_key": "final/fold4/cnn/wbce/train", "best_val_ap": 0.0114, "best_epoch": 6, "minutes": 0.5}
+{"time": "2026-11-22T04:16:03", "kind": "final_done", "fold": 4, "arch": "cnn", "arm": "wbce", "inner_val_ap": 0.0114, "threshold": 0.08894}
+{"time": "2026-11-22T04:16:03", "kind": "run_start", "run_key": "final/fold4/cnn/focal/train", "arch": "cnn", "arm": "focal", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:16:25", "kind": "run_done", "run_key": "final/fold4/cnn/focal/train", "best_val_ap": 0.0125, "best_epoch": 2, "minutes": 0.4}
+{"time": "2026-11-22T04:16:26", "kind": "final_done", "fold": 4, "arch": "cnn", "arm": "focal", "inner_val_ap": 0.0125, "threshold": 0.161}
+{"time": "2026-11-22T04:16:26", "kind": "run_start", "run_key": "final/fold4/cnn/balanced/train", "arch": "cnn", "arm": "balanced", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:16:57", "kind": "run_done", "run_key": "final/fold4/cnn/balanced/train", "best_val_ap": 0.0117, "best_epoch": 6, "minutes": 0.5}
+{"time": "2026-11-22T04:16:58", "kind": "final_done", "fold": 4, "arch": "cnn", "arm": "balanced", "inner_val_ap": 0.0117, "threshold": 0.12452}
+{"time": "2026-11-22T04:16:58", "kind": "run_start", "run_key": "optuna/fold4/lstm/trial000/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:17:19", "kind": "run_done", "run_key": "optuna/fold4/lstm/trial000/inner0", "best_val_ap": 0.0056, "best_epoch": 0, "minutes": 0.3}
+{"time": "2026-11-22T04:17:19", "kind": "optuna_trial", "fold": 4, "arch": "lstm", "trial": 0, "value": 0.0056, "hp": {"lr": 0.0010853199948995028, "batch_size": 32, "dropout": 0.33886202333218474, "hidden": 64, "layers": 1}}
+{"time": "2026-11-22T04:17:19", "kind": "run_start", "run_key": "optuna/fold4/lstm/trial001/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:18:21", "kind": "run_done", "run_key": "optuna/fold4/lstm/trial001/inner0", "best_val_ap": 0.0086, "best_epoch": 8, "minutes": 1.0}
+{"time": "2026-11-22T04:18:21", "kind": "optuna_trial", "fold": 4, "arch": "lstm", "trial": 1, "value": 0.0086, "hp": {"lr": 0.00042048610456672526, "batch_size": 32, "dropout": 0.2864111571403863, "hidden": 32, "layers": 2}}
+{"time": "2026-11-22T04:18:21", "kind": "run_start", "run_key": "optuna/fold4/lstm/trial002/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:18:34", "kind": "run_done", "run_key": "optuna/fold4/lstm/trial002/inner0", "best_val_ap": 0.0069, "best_epoch": 1, "minutes": 0.2}
+{"time": "2026-11-22T04:18:34", "kind": "optuna_trial", "fold": 4, "arch": "lstm", "trial": 2, "value": 0.0069, "hp": {"lr": 0.002059331179340105, "batch_size": 64, "dropout": 0.3121517454574384, "hidden": 64, "layers": 1}}
+{"time": "2026-11-22T04:18:35", "kind": "run_start", "run_key": "optuna/fold4/lstm/trial003/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:19:15", "kind": "run_done", "run_key": "optuna/fold4/lstm/trial003/inner0", "best_val_ap": 0.008, "best_epoch": 3, "minutes": 0.7}
+{"time": "2026-11-22T04:19:15", "kind": "optuna_trial", "fold": 4, "arch": "lstm", "trial": 3, "value": 0.008, "hp": {"lr": 0.00016303968550871443, "batch_size": 32, "dropout": 0.37199875561330487, "hidden": 32, "layers": 2}}
+{"time": "2026-11-22T04:19:15", "kind": "run_start", "run_key": "optuna/fold4/lstm/trial004/inner0", "arch": "lstm", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:19:39", "kind": "run_done", "run_key": "optuna/fold4/lstm/trial004/inner0", "best_val_ap": 0.0072, "best_epoch": 3, "minutes": 0.4}
+{"time": "2026-11-22T04:19:39", "kind": "optuna_trial", "fold": 4, "arch": "lstm", "trial": 4, "value": 0.0072, "hp": {"lr": 0.0008817120492652945, "batch_size": 64, "dropout": 0.1197776016349853, "hidden": 32, "layers": 2}}
+{"time": "2026-11-22T04:19:39", "kind": "hp_frozen", "fold": 4, "arch": "lstm", "trial": 1, "inner_val_ap": 0.0086}
+{"time": "2026-11-22T04:19:39", "kind": "run_start", "run_key": "final/fold4/lstm/bce/train", "arch": "lstm", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:20:27", "kind": "run_done", "run_key": "final/fold4/lstm/bce/train", "best_val_ap": 0.0062, "best_epoch": 5, "minutes": 0.8}
+{"time": "2026-11-22T04:20:27", "kind": "final_done", "fold": 4, "arch": "lstm", "arm": "bce", "inner_val_ap": 0.0062, "threshold": 0.00758}
+{"time": "2026-11-22T04:20:28", "kind": "run_start", "run_key": "final/fold4/lstm/wbce/train", "arch": "lstm", "arm": "wbce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:21:54", "kind": "run_done", "run_key": "final/fold4/lstm/wbce/train", "best_val_ap": 0.0104, "best_epoch": 13, "minutes": 1.4}
+{"time": "2026-11-22T04:21:54", "kind": "final_done", "fold": 4, "arch": "lstm", "arm": "wbce", "inner_val_ap": 0.0104, "threshold": 0.03677}
+{"time": "2026-11-22T04:21:54", "kind": "run_start", "run_key": "final/fold4/lstm/focal/train", "arch": "lstm", "arm": "focal", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:22:45", "kind": "run_done", "run_key": "final/fold4/lstm/focal/train", "best_val_ap": 0.006, "best_epoch": 5, "minutes": 0.8}
+{"time": "2026-11-22T04:22:45", "kind": "final_done", "fold": 4, "arch": "lstm", "arm": "focal", "inner_val_ap": 0.006, "threshold": 0.14034}
+{"time": "2026-11-22T04:22:45", "kind": "run_start", "run_key": "final/fold4/lstm/balanced/train", "arch": "lstm", "arm": "balanced", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:23:29", "kind": "run_done", "run_key": "final/fold4/lstm/balanced/train", "best_val_ap": 0.0177, "best_epoch": 4, "minutes": 0.7}
+{"time": "2026-11-22T04:23:29", "kind": "final_done", "fold": 4, "arch": "lstm", "arm": "balanced", "inner_val_ap": 0.0177, "threshold": 0.79913}
+{"time": "2026-11-22T04:23:30", "kind": "run_start", "run_key": "optuna/fold4/transformer/trial000/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:24:56", "kind": "run_done", "run_key": "optuna/fold4/transformer/trial000/inner0", "best_val_ap": 0.0162, "best_epoch": 5, "minutes": 1.4}
+{"time": "2026-11-22T04:24:56", "kind": "optuna_trial", "fold": 4, "arch": "transformer", "trial": 0, "value": 0.0162, "hp": {"lr": 0.0017371528915113388, "batch_size": 32, "dropout": 0.11565596223827401, "d_model": 128, "heads": 2}}
+{"time": "2026-11-22T04:24:56", "kind": "run_start", "run_key": "optuna/fold4/transformer/trial001/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:26:41", "kind": "run_done", "run_key": "optuna/fold4/transformer/trial001/inner0", "best_val_ap": 0.0089, "best_epoch": 8, "minutes": 1.7}
+{"time": "2026-11-22T04:26:41", "kind": "optuna_trial", "fold": 4, "arch": "transformer", "trial": 1, "value": 0.0089, "hp": {"lr": 0.001796295199964003, "batch_size": 32, "dropout": 0.29736365686106675, "d_model": 64, "heads": 4}}
+{"time": "2026-11-22T04:26:41", "kind": "run_start", "run_key": "optuna/fold4/transformer/trial002/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:27:21", "kind": "run_done", "run_key": "optuna/fold4/transformer/trial002/inner0", "best_val_ap": 0.0077, "best_epoch": 1, "minutes": 0.7}
+{"time": "2026-11-22T04:27:21", "kind": "optuna_trial", "fold": 4, "arch": "transformer", "trial": 2, "value": 0.0077, "hp": {"lr": 0.00013792118696597755, "batch_size": 64, "dropout": 0.289957911715117, "d_model": 64, "heads": 4}}
+{"time": "2026-11-22T04:27:22", "kind": "run_start", "run_key": "optuna/fold4/transformer/trial003/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:29:39", "kind": "run_done", "run_key": "optuna/fold4/transformer/trial003/inner0", "best_val_ap": 0.0113, "best_epoch": 11, "minutes": 2.3}
+{"time": "2026-11-22T04:29:39", "kind": "optuna_trial", "fold": 4, "arch": "transformer", "trial": 3, "value": 0.0113, "hp": {"lr": 0.000494144720276387, "batch_size": 32, "dropout": 0.12406335792789744, "d_model": 128, "heads": 2}}
+{"time": "2026-11-22T04:29:39", "kind": "run_start", "run_key": "optuna/fold4/transformer/trial004/inner0", "arch": "transformer", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:30:19", "kind": "run_done", "run_key": "optuna/fold4/transformer/trial004/inner0", "best_val_ap": 0.0142, "best_epoch": 0, "minutes": 0.7}
+{"time": "2026-11-22T04:30:19", "kind": "optuna_trial", "fold": 4, "arch": "transformer", "trial": 4, "value": 0.0142, "hp": {"lr": 0.0006692893978887612, "batch_size": 32, "dropout": 0.48999691774229154, "d_model": 64, "heads": 2}}
+{"time": "2026-11-22T04:30:19", "kind": "hp_frozen", "fold": 4, "arch": "transformer", "trial": 0, "inner_val_ap": 0.0162}
+{"time": "2026-11-22T04:30:19", "kind": "run_start", "run_key": "final/fold4/transformer/bce/train", "arch": "transformer", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:32:43", "kind": "run_done", "run_key": "final/fold4/transformer/bce/train", "best_val_ap": 0.0086, "best_epoch": 12, "minutes": 2.4}
+{"time": "2026-11-22T04:32:44", "kind": "final_done", "fold": 4, "arch": "transformer", "arm": "bce", "inner_val_ap": 0.0086, "threshold": 0.00729}
+{"time": "2026-11-22T04:32:45", "kind": "run_start", "run_key": "final/fold4/transformer/wbce/train", "arch": "transformer", "arm": "wbce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:34:22", "kind": "run_done", "run_key": "final/fold4/transformer/wbce/train", "best_val_ap": 0.0118, "best_epoch": 6, "minutes": 1.6}
+{"time": "2026-11-22T04:34:23", "kind": "final_done", "fold": 4, "arch": "transformer", "arm": "wbce", "inner_val_ap": 0.0118, "threshold": 0.02557}
+{"time": "2026-11-22T04:34:23", "kind": "run_start", "run_key": "final/fold4/transformer/focal/train", "arch": "transformer", "arm": "focal", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:36:11", "kind": "run_done", "run_key": "final/fold4/transformer/focal/train", "best_val_ap": 0.0102, "best_epoch": 7, "minutes": 1.8}
+{"time": "2026-11-22T04:36:12", "kind": "final_done", "fold": 4, "arch": "transformer", "arm": "focal", "inner_val_ap": 0.0102, "threshold": 0.15896}
+{"time": "2026-11-22T04:36:12", "kind": "run_start", "run_key": "final/fold4/transformer/balanced/train", "arch": "transformer", "arm": "balanced", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:39:17", "kind": "run_done", "run_key": "final/fold4/transformer/balanced/train", "best_val_ap": 0.0182, "best_epoch": 17, "minutes": 3.1}
+{"time": "2026-11-22T04:39:18", "kind": "final_done", "fold": 4, "arch": "transformer", "arm": "balanced", "inner_val_ap": 0.0182, "threshold": 0.9984}
+{"time": "2026-11-22T04:39:19", "kind": "run_start", "run_key": "optuna/fold4/bilstm/trial000/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:39:44", "kind": "run_done", "run_key": "optuna/fold4/bilstm/trial000/inner0", "best_val_ap": 0.0097, "best_epoch": 5, "minutes": 0.4}
+{"time": "2026-11-22T04:39:44", "kind": "optuna_trial", "fold": 4, "arch": "bilstm", "trial": 0, "value": 0.0097, "hp": {"lr": 0.0008916105049384704, "batch_size": 128, "dropout": 0.3762064597818279, "hidden": 32, "layers": 2}}
+{"time": "2026-11-22T04:39:45", "kind": "run_start", "run_key": "optuna/fold4/bilstm/trial001/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:39:55", "kind": "run_done", "run_key": "optuna/fold4/bilstm/trial001/inner0", "best_val_ap": 0.0082, "best_epoch": 0, "minutes": 0.2}
+{"time": "2026-11-22T04:39:55", "kind": "optuna_trial", "fold": 4, "arch": "bilstm", "trial": 1, "value": 0.0082, "hp": {"lr": 0.0006889046097951139, "batch_size": 128, "dropout": 0.38706878519864296, "hidden": 64, "layers": 1}}
+{"time": "2026-11-22T04:39:55", "kind": "run_start", "run_key": "optuna/fold4/bilstm/trial002/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:40:29", "kind": "run_done", "run_key": "optuna/fold4/bilstm/trial002/inner0", "best_val_ap": 0.0089, "best_epoch": 5, "minutes": 0.6}
+{"time": "2026-11-22T04:40:29", "kind": "optuna_trial", "fold": 4, "arch": "bilstm", "trial": 2, "value": 0.0089, "hp": {"lr": 0.0003162545334528856, "batch_size": 128, "dropout": 0.37508977728708237, "hidden": 64, "layers": 2}}
+{"time": "2026-11-22T04:40:29", "kind": "run_start", "run_key": "optuna/fold4/bilstm/trial003/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:40:38", "kind": "run_done", "run_key": "optuna/fold4/bilstm/trial003/inner0", "best_val_ap": 0.0073, "best_epoch": 0, "minutes": 0.1}
+{"time": "2026-11-22T04:40:38", "kind": "optuna_trial", "fold": 4, "arch": "bilstm", "trial": 3, "value": 0.0073, "hp": {"lr": 0.00039578373291164086, "batch_size": 128, "dropout": 0.18892644373651737, "hidden": 32, "layers": 1}}
+{"time": "2026-11-22T04:40:38", "kind": "run_start", "run_key": "optuna/fold4/bilstm/trial004/inner0", "arch": "bilstm", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:40:48", "kind": "run_done", "run_key": "optuna/fold4/bilstm/trial004/inner0", "best_val_ap": 0.0085, "best_epoch": 0, "minutes": 0.2}
+{"time": "2026-11-22T04:40:48", "kind": "optuna_trial", "fold": 4, "arch": "bilstm", "trial": 4, "value": 0.0085, "hp": {"lr": 0.002256075739757339, "batch_size": 128, "dropout": 0.30826284673616244, "hidden": 32, "layers": 1}}
+{"time": "2026-11-22T04:40:49", "kind": "hp_frozen", "fold": 4, "arch": "bilstm", "trial": 0, "inner_val_ap": 0.0097}
+{"time": "2026-11-22T04:40:49", "kind": "run_start", "run_key": "final/fold4/bilstm/bce/train", "arch": "bilstm", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:41:31", "kind": "run_done", "run_key": "final/fold4/bilstm/bce/train", "best_val_ap": 0.0084, "best_epoch": 12, "minutes": 0.7}
+{"time": "2026-11-22T04:41:31", "kind": "final_done", "fold": 4, "arch": "bilstm", "arm": "bce", "inner_val_ap": 0.0084, "threshold": 0.01248}
+{"time": "2026-11-22T04:41:31", "kind": "run_start", "run_key": "final/fold4/bilstm/wbce/train", "arch": "bilstm", "arm": "wbce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:41:46", "kind": "run_done", "run_key": "final/fold4/bilstm/wbce/train", "best_val_ap": 0.0095, "best_epoch": 0, "minutes": 0.2}
+{"time": "2026-11-22T04:41:46", "kind": "final_done", "fold": 4, "arch": "bilstm", "arm": "wbce", "inner_val_ap": 0.0095, "threshold": 0.46387}
+{"time": "2026-11-22T04:41:46", "kind": "run_start", "run_key": "final/fold4/bilstm/focal/train", "arch": "bilstm", "arm": "focal", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:42:00", "kind": "run_done", "run_key": "final/fold4/bilstm/focal/train", "best_val_ap": 0.0076, "best_epoch": 0, "minutes": 0.2}
+{"time": "2026-11-22T04:42:01", "kind": "final_done", "fold": 4, "arch": "bilstm", "arm": "focal", "inner_val_ap": 0.0076, "threshold": 0.13274}
+{"time": "2026-11-22T04:42:01", "kind": "run_start", "run_key": "final/fold4/bilstm/balanced/train", "arch": "bilstm", "arm": "balanced", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:42:26", "kind": "run_done", "run_key": "final/fold4/bilstm/balanced/train", "best_val_ap": 0.0531, "best_epoch": 5, "minutes": 0.4}
+{"time": "2026-11-22T04:42:27", "kind": "final_done", "fold": 4, "arch": "bilstm", "arm": "balanced", "inner_val_ap": 0.0531, "threshold": 0.92442}
+{"time": "2026-11-22T04:42:27", "kind": "run_start", "run_key": "optuna/fold4/hybrid/trial000/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:43:39", "kind": "run_done", "run_key": "optuna/fold4/hybrid/trial000/inner0", "best_val_ap": 0.0144, "best_epoch": 3, "minutes": 1.2}
+{"time": "2026-11-22T04:43:39", "kind": "optuna_trial", "fold": 4, "arch": "hybrid", "trial": 0, "value": 0.0144, "hp": {"lr": 0.001355440628716578, "batch_size": 64, "dropout": 0.3982132659645006, "filters": 32, "kernel": 3, "hidden": 64, "layers": 2, "d_model": 64, "heads": 4}}
+{"time": "2026-11-22T04:43:39", "kind": "run_start", "run_key": "optuna/fold4/hybrid/trial001/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:44:30", "kind": "run_done", "run_key": "optuna/fold4/hybrid/trial001/inner0", "best_val_ap": 0.0155, "best_epoch": 0, "minutes": 0.8}
+{"time": "2026-11-22T04:44:30", "kind": "optuna_trial", "fold": 4, "arch": "hybrid", "trial": 1, "value": 0.0155, "hp": {"lr": 0.0003468005780333433, "batch_size": 64, "dropout": 0.2675736881261489, "filters": 32, "kernel": 7, "hidden": 32, "layers": 2, "d_model": 64, "heads": 4}}
+{"time": "2026-11-22T04:44:31", "kind": "run_start", "run_key": "optuna/fold4/hybrid/trial002/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:46:08", "kind": "run_done", "run_key": "optuna/fold4/hybrid/trial002/inner0", "best_val_ap": 0.0135, "best_epoch": 1, "minutes": 1.6}
+{"time": "2026-11-22T04:46:08", "kind": "optuna_trial", "fold": 4, "arch": "hybrid", "trial": 2, "value": 0.0135, "hp": {"lr": 0.00030494060534918437, "batch_size": 128, "dropout": 0.2447862601853349, "filters": 128, "kernel": 7, "hidden": 32, "layers": 2, "d_model": 64, "heads": 8}}
+{"time": "2026-11-22T04:46:09", "kind": "run_start", "run_key": "optuna/fold4/hybrid/trial003/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:47:36", "kind": "run_done", "run_key": "optuna/fold4/hybrid/trial003/inner0", "best_val_ap": 0.0128, "best_epoch": 5, "minutes": 1.4}
+{"time": "2026-11-22T04:47:36", "kind": "optuna_trial", "fold": 4, "arch": "hybrid", "trial": 3, "value": 0.0128, "hp": {"lr": 0.0012496937688714182, "batch_size": 64, "dropout": 0.13390560100880308, "filters": 32, "kernel": 7, "hidden": 32, "layers": 2, "d_model": 64, "heads": 4}}
+{"time": "2026-11-22T04:47:36", "kind": "run_start", "run_key": "optuna/fold4/hybrid/trial004/inner0", "arch": "hybrid", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:48:40", "kind": "run_done", "run_key": "optuna/fold4/hybrid/trial004/inner0", "best_val_ap": 0.0086, "best_epoch": 0, "minutes": 1.1}
+{"time": "2026-11-22T04:48:40", "kind": "optuna_trial", "fold": 4, "arch": "hybrid", "trial": 4, "value": 0.0086, "hp": {"lr": 0.00012858105432289065, "batch_size": 64, "dropout": 0.4885113771380978, "filters": 64, "kernel": 7, "hidden": 32, "layers": 2, "d_model": 128, "heads": 4}}
+{"time": "2026-11-22T04:48:40", "kind": "hp_frozen", "fold": 4, "arch": "hybrid", "trial": 1, "inner_val_ap": 0.0155}
+{"time": "2026-11-22T04:48:40", "kind": "run_start", "run_key": "final/fold4/hybrid/bce/train", "arch": "hybrid", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:49:28", "kind": "run_done", "run_key": "final/fold4/hybrid/bce/train", "best_val_ap": 0.0157, "best_epoch": 0, "minutes": 0.8}
+{"time": "2026-11-22T04:49:30", "kind": "final_done", "fold": 4, "arch": "hybrid", "arm": "bce", "inner_val_ap": 0.0157, "threshold": 0.00779}
+{"time": "2026-11-22T04:49:30", "kind": "run_start", "run_key": "final/fold4/hybrid/wbce/train", "arch": "hybrid", "arm": "wbce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:50:18", "kind": "run_done", "run_key": "final/fold4/hybrid/wbce/train", "best_val_ap": 0.0245, "best_epoch": 0, "minutes": 0.8}
+{"time": "2026-11-22T04:50:19", "kind": "final_done", "fold": 4, "arch": "hybrid", "arm": "wbce", "inner_val_ap": 0.0245, "threshold": 0.07018}
+{"time": "2026-11-22T04:50:19", "kind": "run_start", "run_key": "final/fold4/hybrid/focal/train", "arch": "hybrid", "arm": "focal", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:51:07", "kind": "run_done", "run_key": "final/fold4/hybrid/focal/train", "best_val_ap": 0.0103, "best_epoch": 0, "minutes": 0.8}
+{"time": "2026-11-22T04:51:08", "kind": "final_done", "fold": 4, "arch": "hybrid", "arm": "focal", "inner_val_ap": 0.0103, "threshold": 0.15238}
+{"time": "2026-11-22T04:51:08", "kind": "run_start", "run_key": "final/fold4/hybrid/balanced/train", "arch": "hybrid", "arm": "balanced", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:52:43", "kind": "run_done", "run_key": "final/fold4/hybrid/balanced/train", "best_val_ap": 0.021, "best_epoch": 6, "minutes": 1.6}
+{"time": "2026-11-22T04:52:44", "kind": "final_done", "fold": 4, "arch": "hybrid", "arm": "balanced", "inner_val_ap": 0.021, "threshold": 0.55148}
+{"time": "2026-11-22T04:52:45", "kind": "run_start", "run_key": "final/fold4/hybrid_noclin/bce/train", "arch": "hybrid_noclin", "arm": "bce", "n_tr": 13261, "n_va": 3302}
+{"time": "2026-11-22T04:53:30", "kind": "run_done", "run_key": "final/fold4/hybrid_noclin/bce/train", "best_val_ap": 0.0069, "best_epoch": 0, "minutes": 0.8}
+{"time": "2026-11-22T04:53:31", "kind": "final_done", "fold": 4, "arch": "hybrid_noclin", "arm": "bce", "inner_val_ap": 0.0069, "threshold": 0.00765}
+{"time": "2026-11-22T04:53:31", "kind": "main_loop_complete", "minutes": 131.1}
+{"time": "2026-11-22T04:59:55", "kind": "ig_done", "n_patients": 91}
+{"time": "2026-11-22T04:59:56", "kind": "deliverables_written", "training_done": true}
+{"time": "2026-11-22T05:00:53", "kind": "session_start", "run_root": "C:\\Users\\ATILLAMERCIMEK\\Desktop\\bengu_tez\\JNU_CTG_Tez\\runs\\full_7b2fd30341", "device": "NVIDIA GeForce RTX 3060 Laptop GPU"}
+{"time": "2026-11-22T05:00:53", "kind": "legacy_inventory", "n_files": 0}
+{"time": "2026-11-22T05:01:00", "kind": "splits_ready", "split_hash": "72197ea719ab", "n_patients": 12568, "n_pos_patients": 91}
+{"time": "2026-11-22T05:01:04", "kind": "sanity_ok", "n": 24}
+{"time": "2026-11-22T05:01:04", "kind": "main_loop_complete", "minutes": 0.0}
+{"time": "2026-11-22T05:07:03", "kind": "ig_done", "n_patients": 91}
+{"time": "2026-11-22T05:07:04", "kind": "deliverables_written", "training_done": true}
+{"time": "2026-11-22T05:15:54", "kind": "session_start", "run_root": "C:\\Users\\ATILLAMERCIMEK\\Desktop\\bengu_tez\\JNU_CTG_Tez\\runs\\full_7b2fd30341", "device": "NVIDIA GeForce RTX 3060 Laptop GPU"}
+{"time": "2026-11-22T05:15:54", "kind": "legacy_inventory", "n_files": 0}
+{"time": "2026-11-22T05:16:00", "kind": "splits_ready", "split_hash": "72197ea719ab", "n_patients": 12568, "n_pos_patients": 91}
+{"time": "2026-11-22T05:16:03", "kind": "sanity_ok", "n": 24}
+{"time": "2026-11-22T05:16:03", "kind": "main_loop_complete", "minutes": 0.0}
+{"time": "2026-11-22T05:22:07", "kind": "ig_done", "n_patients": 91}
+{"time": "2026-11-22T05:22:08", "kind": "deliverables_written", "training_done": true}

@@ -1,0 +1,24 @@
+{
+ "sig": "011f6ddce2ca7f30",
+ "run_key": "final/fold3/transformer/focal/train",
+ "arch": "transformer",
+ "arm": "focal",
+ "hp": {
+  "lr": 0.0010764039450990577,
+  "batch_size": 128,
+  "dropout": 0.4671140795983425,
+  "d_model": 128,
+  "heads": 2
+ },
+ "arm_params": {
+  "gamma": 2.0,
+  "alpha": null
+ },
+ "seed": 3819,
+ "best_val_ap": 0.00974366536461807,
+ "best_epoch": 0,
+ "epochs_run": 6,
+ "early_stopped": true,
+ "total_sec": 31.599999999999998,
+ "peak_gpu_mem_mb": 649.2
+}

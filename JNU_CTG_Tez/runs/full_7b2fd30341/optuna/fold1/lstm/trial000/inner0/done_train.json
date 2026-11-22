@@ -1,0 +1,21 @@
+{
+ "sig": "08619b9af71a50c1",
+ "run_key": "optuna/fold1/lstm/trial000/inner0",
+ "arch": "lstm",
+ "arm": "bce",
+ "hp": {
+  "lr": 0.001229570782146987,
+  "batch_size": 64,
+  "dropout": 0.32732784551223737,
+  "hidden": 32,
+  "layers": 1
+ },
+ "arm_params": {},
+ "seed": 1042,
+ "best_val_ap": 0.013687164812801073,
+ "best_epoch": 0,
+ "epochs_run": 6,
+ "early_stopped": true,
+ "total_sec": 8.6,
+ "peak_gpu_mem_mb": 1566.8
+}

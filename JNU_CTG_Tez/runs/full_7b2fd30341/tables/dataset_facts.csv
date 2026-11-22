@@ -1,0 +1,12 @@
+alan,değer,kaynak,durum
+Veri seti,"JNU-CTG (Jinan University, First Affiliated Hospital, Guangzhou)",README,doğrulandı
+Sürüm,1.0.0,README,doğrulandı
+DOI (README),README'de DOI yok (yer tutucu),README,doğrulanmadı
+DOI (önceki protokol),10.5281/zenodo.21800730,önceki protokol,doğrulanmadı — Zenodo'dan kontrol edin
+Lisans,CC BY 4.0,README + LICENSE.txt,doğrulandı
+Etik,Institutional Review Board of the First Affiliated Hospital of Jinan University (Approval No. JNUKY-2022-018),README,doğrulandı
+Toplama dönemi,README'de tarih aralığı belirtilmemiş,README,belirtilmemiş
+Kayıt dönemi,Antepartum rutin izlem; tipik olarak doğumdan 1–2 hafta önce,README,doğrulandı
+Hedef tanımı,"Neonatal asphyxia was defined according to Chinese Medical Association Perinatal Medicine Branch guidelines: 1-minute or 5-minute Apgar score ≤ 7, accompanied by clinical signs of respiratory depression or need for positive pressure ventilation. Apgar scores include component-level sub-scores (color, heart rate, respiration, reflex, muscle tone) at 1, 5, and 10 minutes.",README,doğrulandı
+Zaman ayrımı,Girdi: doğum öncesi 30 dk CTG; hedef: doğum sonrası neonatal tanı,README,doğrulandı
+Örnekleme / uzunluk,"4 Hz, 7.200 örnek (30 dk), sütunlar FHR, UC; eksik = 0",README,aşağıda dosyalardan yeniden doğrulanır

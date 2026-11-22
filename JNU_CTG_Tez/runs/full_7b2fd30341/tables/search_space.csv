@@ -1,0 +1,10 @@
+parametre,aralik,mimariler
+lr,"[0.0001, 0.003, 'log']",tümü
+batch_size,"[32, 64, 128]",tümü
+dropout,"[0.1, 0.5]",tümü
+filters,"[32, 64, 128]","cnn, hybrid"
+kernel,"[3, 5, 7]","cnn, hybrid"
+hidden,"[32, 64, 128]","lstm, bilstm, hybrid"
+layers,"[1, 2]","lstm, bilstm, hybrid"
+d_model,"[64, 128]","transformer, hybrid"
+heads,"[2, 4, 8]","transformer, hybrid"

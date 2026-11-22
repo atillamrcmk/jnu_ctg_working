@@ -1,0 +1,24 @@
+{
+ "sig": "f73212d84d7bfb54",
+ "run_key": "final/fold0/bilstm/focal/train",
+ "arch": "bilstm",
+ "arm": "focal",
+ "hp": {
+  "lr": 0.00044742221054912224,
+  "batch_size": 64,
+  "dropout": 0.19078191573691436,
+  "hidden": 32,
+  "layers": 2
+ },
+ "arm_params": {
+  "gamma": 2.0,
+  "alpha": null
+ },
+ "seed": 819,
+ "best_val_ap": 0.01194222446014561,
+ "best_epoch": 11,
+ "epochs_run": 17,
+ "early_stopped": true,
+ "total_sec": 60.0,
+ "peak_gpu_mem_mb": 1874.4
+}

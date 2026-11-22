@@ -1,0 +1,25 @@
+{
+ "sig": "0ba3cae6e0a51721",
+ "run_key": "final/fold0/hybrid_noclin/bce/train",
+ "arch": "hybrid_noclin",
+ "arm": "bce",
+ "hp": {
+  "lr": 0.000544080752574205,
+  "batch_size": 64,
+  "dropout": 0.453440697284931,
+  "filters": 32,
+  "kernel": 3,
+  "hidden": 32,
+  "layers": 1,
+  "d_model": 64,
+  "heads": 2
+ },
+ "arm_params": {},
+ "seed": 819,
+ "best_val_ap": 0.014603932403090556,
+ "best_epoch": 5,
+ "epochs_run": 11,
+ "early_stopped": true,
+ "total_sec": 67.5,
+ "peak_gpu_mem_mb": 1437.3
+}

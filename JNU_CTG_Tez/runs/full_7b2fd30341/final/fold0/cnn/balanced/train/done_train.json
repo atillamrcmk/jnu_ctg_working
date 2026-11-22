@@ -1,0 +1,23 @@
+{
+ "sig": "1ae7c22440314435",
+ "run_key": "final/fold0/cnn/balanced/train",
+ "arch": "cnn",
+ "arm": "balanced",
+ "hp": {
+  "lr": 0.0003574712922600243,
+  "batch_size": 32,
+  "dropout": 0.1624074561769746,
+  "filters": 128,
+  "kernel": 5
+ },
+ "arm_params": {
+  "rule": "WeightedRandomSampler: her sınıf toplam 0,5 olasılık; sınıf içinde her hasta eşit (kayıt ağırlığı 1/n_kayıt)"
+ },
+ "seed": 819,
+ "best_val_ap": 0.015264455838088746,
+ "best_epoch": 5,
+ "epochs_run": 11,
+ "early_stopped": true,
+ "total_sec": 81.0,
+ "peak_gpu_mem_mb": 2956.4
+}

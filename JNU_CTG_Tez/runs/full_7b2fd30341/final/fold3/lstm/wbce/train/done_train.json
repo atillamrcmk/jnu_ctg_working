@@ -1,0 +1,26 @@
+{
+ "sig": "3e1d9e337dfa6e56",
+ "run_key": "final/fold3/lstm/wbce/train",
+ "arch": "lstm",
+ "arm": "wbce",
+ "hp": {
+  "lr": 0.0001816305542809618,
+  "batch_size": 32,
+  "dropout": 0.3742568646946448,
+  "hidden": 64,
+  "layers": 2
+ },
+ "arm_params": {
+  "pos_weight": 133.32323232323233,
+  "n_pos_records": 99,
+  "n_neg_records": 13199,
+  "unit": "kayıt (iç eğitim)"
+ },
+ "seed": 3819,
+ "best_val_ap": 0.0060221368527988445,
+ "best_epoch": 5,
+ "epochs_run": 11,
+ "early_stopped": true,
+ "total_sec": 47.9,
+ "peak_gpu_mem_mb": 1325.3
+}

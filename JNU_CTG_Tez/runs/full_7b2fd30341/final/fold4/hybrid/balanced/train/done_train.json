@@ -1,0 +1,27 @@
+{
+ "sig": "a11e82122fb366ca",
+ "run_key": "final/fold4/hybrid/balanced/train",
+ "arch": "hybrid",
+ "arm": "balanced",
+ "hp": {
+  "lr": 0.0003468005780333433,
+  "batch_size": 64,
+  "dropout": 0.2675736881261489,
+  "filters": 32,
+  "kernel": 7,
+  "hidden": 32,
+  "layers": 2,
+  "d_model": 64,
+  "heads": 4
+ },
+ "arm_params": {
+  "rule": "WeightedRandomSampler: her sınıf toplam 0,5 olasılık; sınıf içinde her hasta eşit (kayıt ağırlığı 1/n_kayıt)"
+ },
+ "seed": 4819,
+ "best_val_ap": 0.021028247333853698,
+ "best_epoch": 6,
+ "epochs_run": 12,
+ "early_stopped": true,
+ "total_sec": 94.4,
+ "peak_gpu_mem_mb": 582.8
+}

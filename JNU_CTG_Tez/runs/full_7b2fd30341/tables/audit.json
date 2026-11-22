@@ -1,0 +1,19 @@
+{
+ "dup_record_id": 0,
+ "meta_without_valid_file": [],
+ "file_without_meta": [],
+ "bad_files": [],
+ "target_values": {
+  "0.0": 20557,
+  "1.0": 154,
+  "NaN": 58
+ },
+ "missing_target": 58,
+ "filename_field1_equals_patient_id": 0.0,
+ "filename_field2_equals_gravidity": 0.466753334296307,
+ "filename_field1_maps_to_one_patient": true,
+ "patients_with_multiple_gravidity": 0,
+ "conflicting_patients": 0,
+ "patients_with_labeled_and_missing_records": 0,
+ "patients_all_missing_target": 38
+}
